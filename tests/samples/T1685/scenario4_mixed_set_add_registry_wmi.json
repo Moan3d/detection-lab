@@ -1,0 +1,126 @@
+[
+  {
+    "Event": {
+      "System": {
+        "Provider": "Microsoft-Windows-Sysmon",
+        "ProviderGuid": "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}",
+        "EventID": 1,
+        "Version": 5,
+        "Level": 4,
+        "Task": 1,
+        "Opcode": 0,
+        "Keywords": "0x8000000000000000",
+        "Channel": "Microsoft-Windows-Sysmon/Operational",
+        "Computer": "SRV-SQL-002.corp.contoso.local",
+        "TimeCreated": "2026-12-11T18:51:34.077Z",
+        "EventRecordID": 18004,
+        "ExecutionProcessID": 1232,
+        "ExecutionThreadID": 4521,
+        "SecurityUserID": "S-1-5-18"
+      },
+      "EventData": {
+        "RuleName": "-",
+        "UtcTime": "2026-12-11 18:51:34.077",
+        "ProcessGuid": "{5d4e8b10-f2a9-6543-8e21-000000001003}",
+        "ProcessId": 2210,
+        "Image": "C:\\Windows\\System32\\cmd.exe",
+        "FileVersion": "10.0.22631.1 (WinBuild.160101.0800)",
+        "Description": "Windows Command Processor",
+        "Product": "Microsoft(r) Windows(r) Operating System",
+        "Company": "Microsoft Corporation",
+        "OriginalFileName": "Cmd.Exe",
+        "CommandLine": "cmd.exe /c reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows Defender\\Real-Time Protection\" /v DisableBehaviorMonitoring /t REG_DWORD /d 1 /f & reg add \"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows Defender\\Exclusions\\Paths\" /v C:\\ProgramData\\SqlMgmt /t REG_SZ /d 0 /f & powershell -NoProfile -Command \"Set-MpPreference -DisableScriptScanning $true; Add-MpPreference -ExclusionPath C:\\ProgramData\\SqlMgmt -ExclusionProcess sqlservr.exe\"",
+        "CurrentDirectory": "C:\\Windows\\system32\\",
+        "User": "NT AUTHORITY\\SYSTEM",
+        "LogonGuid": "{5d4e8b10-f2a9-6543-8e21-000000001300}",
+        "LogonId": "0x8a3c1",
+        "TerminalSessionId": 1,
+        "IntegrityLevel": "System",
+        "Hashes": "SHA1=,SHA256=,IMPHASH=",
+        "ParentProcessGuid": "{5d4e8b10-f2a9-6543-8e21-000000001001}",
+        "ParentProcessId": 884,
+        "ParentImage": "C:\\Windows\\System32\\wbem\\WmiPrvSE.exe",
+        "ParentCommandLine": "C:\\Windows\\System32\\wbem\\WmiPrvSE.exe -Embedding",
+        "ParentUser": "NT AUTHORITY\\SYSTEM"
+      }
+    }
+  },
+  {
+    "Event": {
+      "System": {
+        "Provider": "Microsoft-Windows-Sysmon",
+        "ProviderGuid": "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}",
+        "EventID": 12,
+        "Version": 2,
+        "Level": 4,
+        "Task": 12,
+        "Opcode": 0,
+        "Keywords": "0x8000000000000000",
+        "Channel": "Microsoft-Windows-Sysmon/Operational",
+        "Computer": "SRV-SQL-002.corp.contoso.local",
+        "TimeCreated": "2026-12-11T18:51:34.214Z",
+        "EventRecordID": 18005,
+        "ExecutionProcessID": 1232,
+        "ExecutionThreadID": 4521,
+        "SecurityUserID": "S-1-5-18"
+      },
+      "EventData": {
+        "RuleName": "-",
+        "EventType": "CreateValue",
+        "UtcTime": "2026-12-11 18:51:34.214",
+        "ProcessGuid": "{5d4e8b10-f2a9-6543-8e21-000000001004}",
+        "ProcessId": 2244,
+        "Image": "C:\\Windows\\System32\\reg.exe",
+        "TargetObject": "HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows Defender\\Real-Time Protection\\DisableBehaviorMonitoring",
+        "Details": "DWORD (0x00000001)",
+        "User": "NT AUTHORITY\\SYSTEM"
+      }
+    }
+  },
+  {
+    "Event": {
+      "System": {
+        "Provider": "Microsoft-Windows-Sysmon",
+        "ProviderGuid": "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}",
+        "EventID": 1,
+        "Version": 5,
+        "Level": 4,
+        "Task": 1,
+        "Opcode": 0,
+        "Keywords": "0x8000000000000000",
+        "Channel": "Microsoft-Windows-Sysmon/Operational",
+        "Computer": "SRV-SQL-002.corp.contoso.local",
+        "TimeCreated": "2026-12-11T18:51:34.402Z",
+        "EventRecordID": 18006,
+        "ExecutionProcessID": 1232,
+        "ExecutionThreadID": 4521,
+        "SecurityUserID": "S-1-5-18"
+      },
+      "EventData": {
+        "RuleName": "-",
+        "UtcTime": "2026-12-11 18:51:34.402",
+        "ProcessGuid": "{5d4e8b10-f2a9-6543-8e21-000000001005}",
+        "ProcessId": 2278,
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "FileVersion": "10.0.22631.1 (WinBuild.160101.0800)",
+        "Description": "Windows PowerShell",
+        "Product": "Microsoft(r) Windows(r) Operating System",
+        "Company": "Microsoft Corporation",
+        "OriginalFileName": "PowerShell.EXE",
+        "CommandLine": "powershell -NoProfile -Command \"Set-MpPreference -DisableScriptScanning $true; Add-MpPreference -ExclusionPath C:\\ProgramData\\SqlMgmt -ExclusionProcess sqlservr.exe\"",
+        "CurrentDirectory": "C:\\Windows\\system32\\",
+        "User": "NT AUTHORITY\\SYSTEM",
+        "LogonGuid": "{5d4e8b10-f2a9-6543-8e21-000000001300}",
+        "LogonId": "0x8a3c1",
+        "TerminalSessionId": 1,
+        "IntegrityLevel": "System",
+        "Hashes": "SHA1=63BFA97A94FFB8E0FBE2A6B49B1DD0C1F74DB36B,SHA256=9F1F27F4C1DDC7F3B8B0D99EBC5FCBBA85F4D85D1C53DB3E5BE48E0CD8D88F8D,IMPHASH=5456CE8B5B68FE2B4E7F0A9C5C7C5C7C",
+        "ParentProcessGuid": "{5d4e8b10-f2a9-6543-8e21-000000001003}",
+        "ParentProcessId": 2210,
+        "ParentImage": "C:\\Windows\\System32\\cmd.exe",
+        "ParentCommandLine": "cmd.exe /c reg add ... & powershell -NoProfile -Command \"Set-MpPreference ...; Add-MpPreference ...\"",
+        "ParentUser": "NT AUTHORITY\\SYSTEM"
+      }
+    }
+  }
+]

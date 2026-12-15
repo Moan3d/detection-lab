@@ -1,0 +1,1428 @@
+2026-11-29 11:15:50 INFO     [+] Loading ruleset(s)
+2026-11-29 11:15:50 INFO         [>] Loaded JSON/Zircolite ruleset : [link=file:///home/mhndbg/Zircolite/Zircolite-4.0.0-linux-x64/rules/rules_windows_merged.json][cyan]/home/mhndbg/Zircolite/Zircolite-4.0.0-linux-x64/rules/rules_windows_merged.json[/][/link]
+2026-11-29 11:15:50 INFO     [+] 4319 rules loaded
+2026-11-29 11:15:52 INFO     [+] Event filter enabled: [cyan]36[/] channels, [cyan]34[/] EventID-bounded ([cyan]214[/] channel/eventID pairs)
+2026-11-29 11:15:52 INFO     [+]   any EventID allowed on: [cyan]Security, Windows PowerShell[/]
+2026-11-29 11:18:26 INFO     [+] Loading ruleset(s)
+2026-11-29 11:18:26 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1003.001-lsass-comsvcs-dump.yml][cyan]rules/T1003.001-lsass-comsvcs-dump.yml[/][/link]
+2026-11-29 11:18:26 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-11-29 11:18:26 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1003.001-lsass-dump.yml][cyan]rules/T1003.001-lsass-dump.yml[/][/link]
+2026-11-29 11:18:26 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-11-29 11:18:26 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1059.001-WellKnownMaliciousCmdlets.yml][cyan]rules/T1059.001-WellKnownMaliciousCmdlets.yml[/][/link]
+2026-11-29 11:18:27 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-11-29 11:18:27 INFO     [+] 3 rules loaded
+2026-11-29 11:18:27 INFO     [+] Checking prerequisites
+2026-11-29 11:18:27 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-11-29 11:18:27 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-11-29 11:18:27 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-11-29 11:18:27 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/eventlogs/sysmon_10_1_memdump_comsvcs_minidump.evtx][cyan]sysmon_10_1_memdump_comsvcs_minidump.evtx[/][/link]
+2026-11-29 11:18:27 INFO     [+] Processing events (streaming mode)
+2026-11-29 11:18:27 INFO     [+] Flattening: auto → cython
+2026-11-29 11:18:27 INFO     [+] Creating dynamic model
+2026-11-29 11:18:27 INFO     [+] Creating indexes
+2026-11-29 11:18:27 INFO     [+] Total events processed: [magenta]6[/]
+2026-11-29 11:18:27 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/eventlogs/sysmon_10_1_memdump_comsvcs_minidump.evtx][cyan]sysmon_10_1_memdump_comsvcs_minidump.evtx[/][/link] - [yellow]3[/] rules
+2026-11-29 11:18:48 INFO     [+] Loading ruleset(s)
+2026-11-29 11:18:48 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1003.001-lsass-comsvcs-dump.yml][cyan]rules/T1003.001-lsass-comsvcs-dump.yml[/][/link]
+2026-11-29 11:18:48 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-11-29 11:18:48 INFO     [+] 1 rules loaded
+2026-11-29 11:18:48 INFO     [+] Checking prerequisites
+2026-11-29 11:18:48 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-11-29 11:18:48 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-11-29 11:18:48 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-11-29 11:18:48 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/eventlogs/sysmon_10_1_memdump_comsvcs_minidump.evtx][cyan]sysmon_10_1_memdump_comsvcs_minidump.evtx[/][/link]
+2026-11-29 11:18:48 INFO     [+] Processing events (streaming mode)
+2026-11-29 11:18:48 INFO     [+] Flattening: auto → cython
+2026-11-29 11:18:48 INFO     [+] Creating dynamic model
+2026-11-29 11:18:48 INFO     [+] Creating indexes
+2026-11-29 11:18:48 INFO     [+] Total events processed: [magenta]6[/]
+2026-11-29 11:18:48 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/eventlogs/sysmon_10_1_memdump_comsvcs_minidump.evtx][cyan]sysmon_10_1_memdump_comsvcs_minidump.evtx[/][/link] - [yellow]1[/] rules
+2026-11-29 11:19:54 INFO     [+] Loading ruleset(s)
+2026-11-29 11:19:54 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1059.001-WellKnownMaliciousCmdlets.yml][cyan]rules/T1059.001-WellKnownMaliciousCmdlets.yml[/][/link]
+2026-11-29 11:19:54 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-11-29 11:19:54 INFO     [+] 1 rules loaded
+2026-11-29 11:19:54 INFO     [+] Checking prerequisites
+2026-11-29 11:19:54 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-11-29 11:19:54 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-11-29 11:19:54 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-11-29 11:19:54 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/eventlogs/sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx][cyan]sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx[/][/link]
+2026-11-29 11:19:54 INFO     [+] Processing events (streaming mode)
+2026-11-29 11:19:54 INFO     [+] Flattening: auto → cython
+2026-11-29 11:19:54 INFO     [+] Creating dynamic model
+2026-11-29 11:19:54 INFO     [+] Creating indexes
+2026-11-29 11:19:54 INFO     [+] Total events processed: [magenta]2[/]
+2026-11-29 11:19:54 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/eventlogs/sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx][cyan]sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx[/][/link] - [yellow]1[/] rules
+2026-11-29 11:20:42 INFO     [+] Loading ruleset(s)
+2026-11-29 11:20:42 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1059.001-powershell-abuse.yml][cyan]rules/T1059.001-powershell-abuse.yml[/][/link]
+2026-11-29 11:20:42 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-11-29 11:20:42 INFO     [+] 1 rules loaded
+2026-11-29 11:20:42 INFO     [+] Checking prerequisites
+2026-11-29 11:20:42 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-11-29 11:20:42 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-11-29 11:20:42 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-11-29 11:20:42 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/eventlogs/sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx][cyan]sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx[/][/link]
+2026-11-29 11:20:42 INFO     [+] Processing events (streaming mode)
+2026-11-29 11:20:42 INFO     [+] Flattening: auto → cython
+2026-11-29 11:20:42 INFO     [+] Creating dynamic model
+2026-11-29 11:20:42 INFO     [+] Creating indexes
+2026-11-29 11:20:42 INFO     [+] Total events processed: [magenta]2[/]
+2026-11-29 11:20:42 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/eventlogs/sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx][cyan]sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx[/][/link] - [yellow]1[/] rules
+2026-11-29 11:24:57 INFO     [+] Loading ruleset(s)
+2026-11-29 11:24:57 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1003.001-lsass-comsvcs-dump.yml][cyan]rules/T1003.001-lsass-comsvcs-dump.yml[/][/link]
+2026-11-29 11:24:57 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-11-29 11:24:57 INFO     [+] 1 rules loaded
+2026-11-29 11:24:57 INFO     [+] Checking prerequisites
+2026-11-29 11:24:57 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-11-29 11:24:57 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-11-29 11:24:57 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-11-29 11:24:57 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/eventlogs/sysmon_10_1_memdump_comsvcs_minidump.evtx][cyan]sysmon_10_1_memdump_comsvcs_minidump.evtx[/][/link]
+2026-11-29 11:24:57 INFO     [+] Processing events (streaming mode)
+2026-11-29 11:24:57 INFO     [+] Flattening: auto → cython
+2026-11-29 11:24:57 INFO     [+] Creating dynamic model
+2026-11-29 11:24:57 INFO     [+] Creating indexes
+2026-11-29 11:24:57 INFO     [+] Total events processed: [magenta]6[/]
+2026-11-29 11:24:57 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/eventlogs/sysmon_10_1_memdump_comsvcs_minidump.evtx][cyan]sysmon_10_1_memdump_comsvcs_minidump.evtx[/][/link] - [yellow]1[/] rules
+2026-11-29 11:52:18 INFO     [+] Loading ruleset(s)
+2026-11-29 11:52:18 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1003.001-lsass-dump.yml][cyan]rules/T1003.001-lsass-dump.yml[/][/link]
+2026-11-29 11:52:18 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-11-29 11:52:18 INFO     [+] 1 rules loaded
+2026-11-29 11:52:18 INFO     [+] Checking prerequisites
+2026-11-29 11:52:18 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-11-29 11:52:18 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-11-29 11:52:18 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-11-29 11:52:18 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/eventlogs/sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx][cyan]sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx[/][/link]
+2026-11-29 11:52:18 INFO     [+] Processing events (streaming mode)
+2026-11-29 11:52:18 INFO     [+] Flattening: auto → cython
+2026-11-29 11:52:18 INFO     [+] Creating dynamic model
+2026-11-29 11:52:18 INFO     [+] Creating indexes
+2026-11-29 11:52:18 INFO     [+] Total events processed: [magenta]2[/]
+2026-11-29 11:52:18 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/eventlogs/sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx][cyan]sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx[/][/link] - [yellow]1[/] rules
+2026-11-29 12:00:20 INFO     [+] Loading ruleset(s)
+2026-11-29 12:00:20 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1003.001-lsass-dump.yml][cyan]rules/T1003.001-lsass-dump.yml[/][/link]
+2026-11-29 12:00:20 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-11-29 12:00:20 INFO     [+] 1 rules loaded
+2026-11-29 12:00:20 INFO     [+] Checking prerequisites
+2026-11-29 12:00:20 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-11-29 12:00:20 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-11-29 12:00:20 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-11-29 12:00:20 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/eventlogs/sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx][cyan]sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx[/][/link]
+2026-11-29 12:00:20 INFO     [+] Processing events (streaming mode)
+2026-11-29 12:00:20 INFO     [+] Flattening: auto → cython
+2026-11-29 12:00:20 INFO     [+] Creating dynamic model
+2026-11-29 12:00:20 INFO     [+] Creating indexes
+2026-11-29 12:00:20 INFO     [+] Total events processed: [magenta]2[/]
+2026-11-29 12:00:20 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/eventlogs/sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx][cyan]sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx[/][/link] - [yellow]1[/] rules
+2026-11-29 12:01:22 INFO     [+] Loading ruleset(s)
+2026-11-29 12:01:22 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1003.001-lsass-comsvcs-dump.yml][cyan]rules/T1003.001-lsass-comsvcs-dump.yml[/][/link]
+2026-11-29 12:01:22 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-11-29 12:01:22 INFO     [+] 1 rules loaded
+2026-11-29 12:01:22 INFO     [+] Checking prerequisites
+2026-11-29 12:01:22 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-11-29 12:01:22 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-11-29 12:01:22 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-11-29 12:01:22 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/eventlogs/sysmon_10_1_memdump_comsvcs_minidump.evtx][cyan]sysmon_10_1_memdump_comsvcs_minidump.evtx[/][/link]
+2026-11-29 12:01:22 INFO     [+] Processing events (streaming mode)
+2026-11-29 12:01:22 INFO     [+] Flattening: auto → cython
+2026-11-29 12:01:22 INFO     [+] Creating dynamic model
+2026-11-29 12:01:22 INFO     [+] Creating indexes
+2026-11-29 12:01:22 INFO     [+] Total events processed: [magenta]6[/]
+2026-11-29 12:01:22 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/eventlogs/sysmon_10_1_memdump_comsvcs_minidump.evtx][cyan]sysmon_10_1_memdump_comsvcs_minidump.evtx[/][/link] - [yellow]1[/] rules
+2026-12-02 01:24:37 INFO     [+] Loading ruleset(s)
+2026-12-02 01:24:37 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1003.001-lsass-comsvcs-dump.yml][cyan]rules/T1003.001-lsass-comsvcs-dump.yml[/][/link]
+2026-12-02 01:24:37 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-02 01:24:37 INFO     [+] 1 rules loaded
+2026-12-02 01:24:37 INFO     [+] Checking prerequisites
+2026-12-02 01:24:38 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-02 01:24:38 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-02 01:24:38 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-02 01:24:38 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx][cyan]sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx[/][/link]
+2026-12-02 01:24:38 INFO     [+] Processing events (streaming mode)
+2026-12-02 01:24:38 INFO     [+] Flattening: auto → cython
+2026-12-02 01:24:38 INFO     [+] Creating dynamic model
+2026-12-02 01:24:38 INFO     [+] Creating indexes
+2026-12-02 01:24:38 INFO     [+] Total events processed: [magenta]2[/]
+2026-12-02 01:24:38 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx][cyan]sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx[/][/link] - [yellow]1[/] rules
+2026-12-02 01:25:12 INFO     [+] Loading ruleset(s)
+2026-12-02 01:25:12 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1003.001-lsass-dump.yml][cyan]rules/T1003.001-lsass-dump.yml[/][/link]
+2026-12-02 01:25:12 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-02 01:25:12 INFO     [+] 1 rules loaded
+2026-12-02 01:25:12 INFO     [+] Checking prerequisites
+2026-12-02 01:25:12 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-02 01:25:12 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-02 01:25:12 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-02 01:25:12 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/sysmon_10_1_memdump_comsvcs_minidump.evtx][cyan]sysmon_10_1_memdump_comsvcs_minidump.evtx[/][/link]
+2026-12-02 01:25:12 INFO     [+] Processing events (streaming mode)
+2026-12-02 01:25:12 INFO     [+] Flattening: auto → cython
+2026-12-02 01:25:12 INFO     [+] Creating dynamic model
+2026-12-02 01:25:12 INFO     [+] Creating indexes
+2026-12-02 01:25:12 INFO     [+] Total events processed: [magenta]6[/]
+2026-12-02 01:25:12 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/sysmon_10_1_memdump_comsvcs_minidump.evtx][cyan]sysmon_10_1_memdump_comsvcs_minidump.evtx[/][/link] - [yellow]1[/] rules
+2026-12-02 01:25:25 INFO     [+] Loading ruleset(s)
+2026-12-02 01:25:25 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1003.001-lsass-dump.yml][cyan]rules/T1003.001-lsass-dump.yml[/][/link]
+2026-12-02 01:25:25 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-02 01:25:25 INFO     [+] 1 rules loaded
+2026-12-02 01:25:25 INFO     [+] Checking prerequisites
+2026-12-02 01:25:25 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-02 01:25:25 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-02 01:25:25 INFO     [+] Executor: thread (files below the 50 MiB average process threshold)
+2026-12-02 01:25:25 INFO     [+] Processed: [cyan]2[/] files │ [magenta]8[/] events │ [yellow]0.1s[/]
+2026-12-02 01:29:51 INFO     [+] Loading ruleset(s)
+2026-12-02 01:29:51 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules][cyan]rules[/][/link]
+2026-12-02 01:29:51 ERROR    [red]    [-] Cannot convert rules Unknown modifier 'utf16le' in /home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/]
+2026-12-02 01:29:51 ERROR    [red]    [-] No rules to execute ![/]
+2026-12-02 01:29:51 ERROR    [red]    [-] No rules to execute: check the ruleset(s) given to [cyan]--ruleset[/][/]
+2026-12-02 01:32:12 INFO     [+] Loading ruleset(s)
+2026-12-02 01:32:12 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules][cyan]rules[/][/link]
+2026-12-02 01:32:12 INFO     [green]\[✓][/] Converted [cyan]18[/] rules
+2026-12-02 01:32:12 INFO     [+] 18 rules loaded
+2026-12-02 01:32:12 INFO     [+] Checking prerequisites
+2026-12-02 01:32:12 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-02 01:32:12 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-02 01:32:12 INFO     [+] Executor: thread (files below the 50 MiB average process threshold)
+2026-12-02 01:32:12 INFO     [+] Processed: [cyan]2[/] files │ [magenta]8[/] events │ [yellow]0.1s[/]
+2026-12-07 10:54:49 INFO     [+] Loading ruleset(s)
+2026-12-07 10:54:49 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/][/link]
+2026-12-07 10:54:49 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-07 10:54:49 INFO     [+] 1 rules loaded
+2026-12-07 10:54:49 INFO     [+] Checking prerequisites
+2026-12-07 10:54:50 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-07 10:54:50 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-07 10:54:50 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-07 10:54:50 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-07 10:54:50 INFO     [+] Processing events (streaming mode)
+2026-12-07 10:54:50 INFO     [+] Flattening: auto → cython
+2026-12-07 10:54:50 INFO     [+] Creating dynamic model
+2026-12-07 10:54:50 INFO     [+] Creating indexes
+2026-12-07 10:54:50 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-07 10:54:50 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]1[/] rules
+2026-12-07 10:59:08 INFO     [+] Loading ruleset(s)
+2026-12-07 10:59:08 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/][/link]
+2026-12-07 10:59:08 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-07 10:59:08 INFO     [+] 1 rules loaded
+2026-12-07 10:59:08 INFO     [+] Checking prerequisites
+2026-12-07 10:59:08 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-07 10:59:08 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-07 10:59:08 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-07 10:59:08 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-07 10:59:08 INFO     [+] Processing events (streaming mode)
+2026-12-07 10:59:08 INFO     [+] Flattening: auto → cython
+2026-12-07 10:59:08 INFO     [+] Creating dynamic model
+2026-12-07 10:59:08 INFO     [+] Creating indexes
+2026-12-07 10:59:08 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-07 10:59:08 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]1[/] rules
+2026-12-07 11:00:49 INFO     [+] Loading ruleset(s)
+2026-12-07 11:00:49 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/][/link]
+2026-12-07 11:00:50 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-07 11:00:50 INFO     [+] 1 rules loaded
+2026-12-07 11:00:50 INFO     [+] Checking prerequisites
+2026-12-07 11:00:50 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-07 11:00:50 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-07 11:00:50 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-07 11:00:50 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-07 11:00:50 INFO     [+] Processing events (streaming mode)
+2026-12-07 11:00:50 INFO     [+] Flattening: auto → cython
+2026-12-07 11:00:50 INFO     [+] Creating dynamic model
+2026-12-07 11:00:50 INFO     [+] Creating indexes
+2026-12-07 11:00:50 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-07 11:00:50 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]1[/] rules
+2026-12-07 11:06:15 INFO     [+] Loading ruleset(s)
+2026-12-07 11:06:15 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/][/link]
+2026-12-07 11:06:15 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-07 11:06:15 INFO     [+] 1 rules loaded
+2026-12-07 11:06:15 INFO     [+] Checking prerequisites
+2026-12-07 11:06:15 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-07 11:06:15 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-07 11:06:15 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-07 11:06:16 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-07 11:06:16 INFO     [+] Processing events (streaming mode)
+2026-12-07 11:06:16 INFO     [+] Flattening: auto → cython
+2026-12-07 11:06:16 INFO     [+] Creating dynamic model
+2026-12-07 11:06:16 INFO     [+] Creating indexes
+2026-12-07 11:06:16 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-07 11:06:16 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]1[/] rules
+2026-12-07 11:07:45 INFO     [+] Loading ruleset(s)
+2026-12-07 11:07:45 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/][/link]
+2026-12-07 11:07:45 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-07 11:07:45 INFO     [+] 1 rules loaded
+2026-12-07 11:07:45 INFO     [+] Checking prerequisites
+2026-12-07 11:07:45 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-07 11:07:45 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-07 11:07:45 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-07 11:07:45 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-07 11:07:45 INFO     [+] Processing events (streaming mode)
+2026-12-07 11:07:45 INFO     [+] Flattening: auto → cython
+2026-12-07 11:07:45 INFO     [+] Creating dynamic model
+2026-12-07 11:07:45 INFO     [+] Creating indexes
+2026-12-07 11:07:45 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-07 11:07:45 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]1[/] rules
+2026-12-07 11:09:13 INFO     [+] Loading ruleset(s)
+2026-12-07 11:09:13 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/][/link]
+2026-12-07 11:09:13 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-07 11:09:13 INFO     [+] 1 rules loaded
+2026-12-07 11:09:13 INFO     [+] Checking prerequisites
+2026-12-07 11:09:13 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-07 11:09:13 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-07 11:09:13 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-07 11:09:13 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-07 11:09:13 INFO     [+] Processing events (streaming mode)
+2026-12-07 11:09:13 INFO     [+] Flattening: auto → cython
+2026-12-07 11:09:13 INFO     [+] Creating dynamic model
+2026-12-07 11:09:13 INFO     [+] Creating indexes
+2026-12-07 11:09:13 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-07 11:09:13 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]1[/] rules
+2026-12-07 11:12:43 INFO     [+] Loading ruleset(s)
+2026-12-07 11:12:43 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/][/link]
+2026-12-07 11:12:43 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-07 11:12:43 INFO     [+] 1 rules loaded
+2026-12-07 11:12:43 INFO     [+] Checking prerequisites
+2026-12-07 11:12:43 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-07 11:12:43 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-07 11:12:43 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-07 11:12:43 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-07 11:12:43 INFO     [+] Processing events (streaming mode)
+2026-12-07 11:12:43 INFO     [+] Flattening: auto → cython
+2026-12-07 11:12:43 INFO     [+] Creating dynamic model
+2026-12-07 11:12:43 INFO     [+] Creating indexes
+2026-12-07 11:12:43 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-07 11:12:43 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]1[/] rules
+2026-12-07 11:15:10 INFO     [+] Loading ruleset(s)
+2026-12-07 11:15:10 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules][cyan]rules[/][/link]
+2026-12-07 11:15:10 INFO     [green]\[✓][/] Converted [cyan]18[/] rules
+2026-12-07 11:15:10 INFO     [+] 18 rules loaded
+2026-12-07 11:15:10 INFO     [+] Checking prerequisites
+2026-12-07 11:15:10 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-07 11:15:10 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-07 11:15:10 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-07 11:15:10 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-07 11:15:10 INFO     [+] Processing events (streaming mode)
+2026-12-07 11:15:10 INFO     [+] Flattening: auto → cython
+2026-12-07 11:15:10 INFO     [+] Creating dynamic model
+2026-12-07 11:15:10 INFO     [+] Creating indexes
+2026-12-07 11:15:10 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-07 11:15:10 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]18[/] rules
+2026-12-07 11:15:10 WARNING  [yellow]   [!] 1 rule(s) could not be evaluated and matched nothing: Certutil Ingress Download and File Creation (use --debug for the SQL error)[/]
+2026-12-07 11:18:35 INFO     [+] Loading ruleset(s)
+2026-12-07 11:18:35 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/][/link]
+2026-12-07 11:18:35 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-07 11:18:35 INFO     [+] 1 rules loaded
+2026-12-07 11:18:35 INFO     [+] Checking prerequisites
+2026-12-07 11:18:35 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-07 11:18:35 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-07 11:18:35 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-07 11:18:35 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-07 11:18:35 INFO     [+] Processing events (streaming mode)
+2026-12-07 11:18:35 INFO     [+] Flattening: auto → cython
+2026-12-07 11:18:35 INFO     [+] Creating dynamic model
+2026-12-07 11:18:35 INFO     [+] Creating indexes
+2026-12-07 11:18:35 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-07 11:18:35 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]1[/] rules
+2026-12-10 08:24:02 INFO     [+] Loading ruleset(s)
+2026-12-10 08:24:02 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/][/link]
+2026-12-10 08:24:02 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 08:24:02 INFO     [+] 1 rules loaded
+2026-12-10 08:24:02 INFO     [+] Checking prerequisites
+2026-12-10 08:24:02 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-10 08:24:02 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 08:24:02 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 08:24:02 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-10 08:24:02 INFO     [+] Processing events (streaming mode)
+2026-12-10 08:24:02 INFO     [+] Flattening: auto → cython
+2026-12-10 08:24:02 INFO     [+] Creating dynamic model
+2026-12-10 08:24:02 INFO     [+] Creating indexes
+2026-12-10 08:24:02 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-10 08:24:02 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]1[/] rules
+2026-12-10 08:25:35 INFO     [+] Loading ruleset(s)
+2026-12-10 08:25:35 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/][/link]
+2026-12-10 08:25:35 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 08:25:35 INFO     [+] 1 rules loaded
+2026-12-10 08:25:35 INFO     [+] Checking prerequisites
+2026-12-10 08:25:35 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-10 08:25:35 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 08:25:35 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 08:25:35 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-10 08:25:35 INFO     [+] Processing events (streaming mode)
+2026-12-10 08:25:35 INFO     [+] Flattening: auto → cython
+2026-12-10 08:25:35 INFO     [+] Creating dynamic model
+2026-12-10 08:25:35 INFO     [+] Creating indexes
+2026-12-10 08:25:35 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-10 08:25:35 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]1[/] rules
+2026-12-10 08:25:48 INFO     [+] Loading ruleset(s)
+2026-12-10 08:25:48 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/][/link]
+2026-12-10 08:25:48 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 08:25:48 INFO     [+] 1 rules loaded
+2026-12-10 08:25:48 INFO     [+] Checking prerequisites
+2026-12-10 08:25:48 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-10 08:25:48 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 08:25:48 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 08:25:48 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-10 08:25:48 INFO     [+] Processing events (streaming mode)
+2026-12-10 08:25:48 INFO     [+] Flattening: auto → cython
+2026-12-10 08:25:48 INFO     [+] Creating dynamic model
+2026-12-10 08:25:48 INFO     [+] Creating indexes
+2026-12-10 08:25:48 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-10 08:25:48 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]1[/] rules
+2026-12-10 08:25:53 INFO     [+] Loading ruleset(s)
+2026-12-10 08:25:53 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/][/link]
+2026-12-10 08:25:53 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 08:25:53 INFO     [+] 1 rules loaded
+2026-12-10 08:25:53 INFO     [+] Checking prerequisites
+2026-12-10 08:25:53 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-10 08:25:53 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 08:25:53 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 08:25:53 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-10 08:25:53 INFO     [+] Processing events (streaming mode)
+2026-12-10 08:25:53 INFO     [+] Flattening: auto → cython
+2026-12-10 08:25:53 INFO     [+] Creating dynamic model
+2026-12-10 08:25:53 INFO     [+] Creating indexes
+2026-12-10 08:25:53 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-10 08:25:53 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]1[/] rules
+2026-12-10 08:43:42 INFO     [+] Loading ruleset(s)
+2026-12-10 08:43:42 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable_ps_script.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable_ps_script.yml[/][/link]
+2026-12-10 08:43:42 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 08:43:42 INFO     [+] 1 rules loaded
+2026-12-10 08:43:42 INFO     [+] Checking prerequisites
+2026-12-10 08:43:42 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-10 08:43:42 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 08:43:42 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 08:43:42 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-10 08:43:42 INFO     [+] Processing events (streaming mode)
+2026-12-10 08:43:42 INFO     [+] Flattening: auto → cython
+2026-12-10 08:43:42 INFO     [+] Creating dynamic model
+2026-12-10 08:43:42 INFO     [+] Creating indexes
+2026-12-10 08:43:42 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-10 08:43:42 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]1[/] rules
+2026-12-10 08:43:57 INFO     [+] Loading ruleset(s)
+2026-12-10 08:43:57 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable_ps_script.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable_ps_script.yml[/][/link]
+2026-12-10 08:43:57 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 08:43:57 INFO     [+] 1 rules loaded
+2026-12-10 08:43:57 INFO     [+] Checking prerequisites
+2026-12-10 08:43:57 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-10 08:43:57 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 08:43:57 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 08:43:57 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-10 08:43:57 INFO     [+] Processing events (streaming mode)
+2026-12-10 08:43:57 INFO     [+] Flattening: auto → cython
+2026-12-10 08:43:57 INFO     [+] Creating dynamic model
+2026-12-10 08:43:57 INFO     [+] Creating indexes
+2026-12-10 08:43:57 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-10 08:43:57 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]1[/] rules
+2026-12-10 08:44:04 INFO     [+] Loading ruleset(s)
+2026-12-10 08:44:04 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable_ps_script.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable_ps_script.yml[/][/link]
+2026-12-10 08:44:04 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 08:44:04 INFO     [+] 1 rules loaded
+2026-12-10 08:44:04 INFO     [+] Checking prerequisites
+2026-12-10 08:44:04 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-10 08:44:04 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 08:44:04 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 08:44:04 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-10 08:44:04 INFO     [+] Processing events (streaming mode)
+2026-12-10 08:44:04 INFO     [+] Flattening: auto → cython
+2026-12-10 08:44:04 INFO     [+] Creating dynamic model
+2026-12-10 08:44:04 INFO     [+] Creating indexes
+2026-12-10 08:44:04 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-10 08:44:04 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]1[/] rules
+2026-12-10 08:44:09 INFO     [+] Loading ruleset(s)
+2026-12-10 08:44:09 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable_ps_script.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable_ps_script.yml[/][/link]
+2026-12-10 08:44:10 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 08:44:10 INFO     [+] 1 rules loaded
+2026-12-10 08:44:10 INFO     [+] Checking prerequisites
+2026-12-10 08:44:10 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-10 08:44:10 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 08:44:10 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 08:44:10 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-10 08:44:10 INFO     [+] Processing events (streaming mode)
+2026-12-10 08:44:10 INFO     [+] Flattening: auto → cython
+2026-12-10 08:44:10 INFO     [+] Creating dynamic model
+2026-12-10 08:44:10 INFO     [+] Creating indexes
+2026-12-10 08:44:10 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-10 08:44:10 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]1[/] rules
+2026-12-10 09:47:53 INFO     [+] Loading ruleset(s)
+2026-12-10 09:47:53 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable_ps_script.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable_ps_script.yml[/][/link]
+2026-12-10 09:47:53 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 09:47:53 INFO     [+] 1 rules loaded
+2026-12-10 09:47:53 INFO     [+] Checking prerequisites
+2026-12-10 09:47:53 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-10 09:47:53 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 09:47:53 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 09:47:53 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-10 09:47:53 INFO     [+] Processing events (streaming mode)
+2026-12-10 09:47:53 INFO     [+] Flattening: auto → cython
+2026-12-10 09:47:53 INFO     [+] Creating dynamic model
+2026-12-10 09:47:53 INFO     [+] Creating indexes
+2026-12-10 09:47:53 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-10 09:47:53 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]1[/] rules
+2026-12-10 09:48:05 INFO     [+] Loading ruleset(s)
+2026-12-10 09:48:05 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable_ps_script.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable_ps_script.yml[/][/link]
+2026-12-10 09:48:05 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 09:48:05 INFO     [+] 1 rules loaded
+2026-12-10 09:48:05 INFO     [+] Checking prerequisites
+2026-12-10 09:48:05 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-10 09:48:05 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-10 09:48:05 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 09:48:05 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link]
+2026-12-10 09:48:05 INFO     [+] Processing events (streaming mode)
+2026-12-10 09:48:05 INFO     [+] Flattening: auto → cython
+2026-12-10 09:48:05 INFO     [+] Creating dynamic model
+2026-12-10 09:48:05 INFO     [+] Creating indexes
+2026-12-10 09:48:05 INFO     [+] Total events processed: [magenta]6[/]
+2026-12-10 09:48:05 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link] - [yellow]1[/] rules
+2026-12-10 09:48:14 INFO     [+] Loading ruleset(s)
+2026-12-10 09:48:14 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable_ps_script.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable_ps_script.yml[/][/link]
+2026-12-10 09:48:14 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 09:48:14 INFO     [+] 1 rules loaded
+2026-12-10 09:48:14 INFO     [+] Checking prerequisites
+2026-12-10 09:48:14 INFO     [+] Auto-detected log type: [cyan]generic_xml[/] ([yellow]xml[/]) - confidence: [red]low[/]
+2026-12-10 09:48:14 WARNING  [yellow]   [!] Low confidence detection. Consider using explicit format flags (-j, -x, -S, -AU, etc.)[/]
+2026-12-10 09:48:14 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 09:48:14 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.xml][cyan]defender_sigma_synthetic.xml[/][/link]
+2026-12-10 09:48:14 INFO     [+] Processing events (streaming mode)
+2026-12-10 09:48:14 INFO     [+] Flattening: auto → cython
+2026-12-10 09:48:14 INFO     [+] Creating dynamic model
+2026-12-10 09:48:14 INFO     [+] Creating indexes
+2026-12-10 09:48:14 INFO     [+] Total events processed: [magenta]6[/]
+2026-12-10 09:48:14 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.xml][cyan]defender_sigma_synthetic.xml[/][/link] - [yellow]1[/] rules
+2026-12-10 09:48:41 INFO     [+] Loading ruleset(s)
+2026-12-10 09:48:41 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/][/link]
+2026-12-10 09:48:41 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 09:48:41 INFO     [+] 1 rules loaded
+2026-12-10 09:48:41 INFO     [+] Checking prerequisites
+2026-12-10 09:48:41 INFO     [+] Auto-detected log type: [cyan]generic_xml[/] ([yellow]xml[/]) - confidence: [red]low[/]
+2026-12-10 09:48:41 WARNING  [yellow]   [!] Low confidence detection. Consider using explicit format flags (-j, -x, -S, -AU, etc.)[/]
+2026-12-10 09:48:41 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 09:48:41 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.xml][cyan]defender_sigma_synthetic.xml[/][/link]
+2026-12-10 09:48:41 INFO     [+] Processing events (streaming mode)
+2026-12-10 09:48:41 INFO     [+] Flattening: auto → cython
+2026-12-10 09:48:41 INFO     [+] Creating dynamic model
+2026-12-10 09:48:41 INFO     [+] Creating indexes
+2026-12-10 09:48:41 INFO     [+] Total events processed: [magenta]6[/]
+2026-12-10 09:48:41 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.xml][cyan]defender_sigma_synthetic.xml[/][/link] - [yellow]1[/] rules
+2026-12-10 09:48:52 INFO     [+] Loading ruleset(s)
+2026-12-10 09:48:52 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/][/link]
+2026-12-10 09:48:52 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 09:48:52 INFO     [+] 1 rules loaded
+2026-12-10 09:48:52 INFO     [+] Checking prerequisites
+2026-12-10 09:48:52 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-10 09:48:52 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 09:48:52 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 09:48:52 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-10 09:48:52 INFO     [+] Processing events (streaming mode)
+2026-12-10 09:48:52 INFO     [+] Flattening: auto → cython
+2026-12-10 09:48:52 INFO     [+] Creating dynamic model
+2026-12-10 09:48:52 INFO     [+] Creating indexes
+2026-12-10 09:48:52 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-10 09:48:52 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]1[/] rules
+2026-12-10 09:49:01 INFO     [+] Loading ruleset(s)
+2026-12-10 09:49:01 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/][/link]
+2026-12-10 09:49:01 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 09:49:01 INFO     [+] 1 rules loaded
+2026-12-10 09:49:01 INFO     [+] Checking prerequisites
+2026-12-10 09:49:01 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-10 09:49:01 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-10 09:49:01 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 09:49:01 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link]
+2026-12-10 09:49:01 INFO     [+] Processing events (streaming mode)
+2026-12-10 09:49:01 INFO     [+] Flattening: auto → cython
+2026-12-10 09:49:01 INFO     [+] Creating dynamic model
+2026-12-10 09:49:01 INFO     [+] Creating indexes
+2026-12-10 09:49:01 INFO     [+] Total events processed: [magenta]6[/]
+2026-12-10 09:49:01 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link] - [yellow]1[/] rules
+2026-12-10 09:49:19 INFO     [+] Loading ruleset(s)
+2026-12-10 09:49:19 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_execlude.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_execlude.yml[/][/link]
+2026-12-10 09:49:19 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 09:49:19 INFO     [+] 1 rules loaded
+2026-12-10 09:49:19 INFO     [+] Checking prerequisites
+2026-12-10 09:49:19 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-10 09:49:19 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-10 09:49:19 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 09:49:19 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link]
+2026-12-10 09:49:19 INFO     [+] Processing events (streaming mode)
+2026-12-10 09:49:19 INFO     [+] Flattening: auto → cython
+2026-12-10 09:49:19 INFO     [+] Creating dynamic model
+2026-12-10 09:49:19 INFO     [+] Creating indexes
+2026-12-10 09:49:19 INFO     [+] Total events processed: [magenta]6[/]
+2026-12-10 09:49:19 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link] - [yellow]1[/] rules
+2026-12-10 09:49:31 INFO     [+] Loading ruleset(s)
+2026-12-10 09:49:31 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_execlude.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_execlude.yml[/][/link]
+2026-12-10 09:49:31 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 09:49:31 INFO     [+] 1 rules loaded
+2026-12-10 09:49:31 INFO     [+] Checking prerequisites
+2026-12-10 09:49:31 INFO     [+] Auto-detected log type: [cyan]generic_xml[/] ([yellow]xml[/]) - confidence: [red]low[/]
+2026-12-10 09:49:31 WARNING  [yellow]   [!] Low confidence detection. Consider using explicit format flags (-j, -x, -S, -AU, etc.)[/]
+2026-12-10 09:49:31 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 09:49:31 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.xml][cyan]defender_sigma_synthetic.xml[/][/link]
+2026-12-10 09:49:31 INFO     [+] Processing events (streaming mode)
+2026-12-10 09:49:31 INFO     [+] Flattening: auto → cython
+2026-12-10 09:49:31 INFO     [+] Creating dynamic model
+2026-12-10 09:49:31 INFO     [+] Creating indexes
+2026-12-10 09:49:31 INFO     [+] Total events processed: [magenta]6[/]
+2026-12-10 09:49:31 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.xml][cyan]defender_sigma_synthetic.xml[/][/link] - [yellow]1[/] rules
+2026-12-10 09:49:37 INFO     [+] Loading ruleset(s)
+2026-12-10 09:49:37 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_execlude.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_execlude.yml[/][/link]
+2026-12-10 09:49:37 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 09:49:37 INFO     [+] 1 rules loaded
+2026-12-10 09:49:37 INFO     [+] Checking prerequisites
+2026-12-10 09:49:37 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-10 09:49:37 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 09:49:37 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 09:49:37 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-10 09:49:37 INFO     [+] Processing events (streaming mode)
+2026-12-10 09:49:37 INFO     [+] Flattening: auto → cython
+2026-12-10 09:49:37 INFO     [+] Creating dynamic model
+2026-12-10 09:49:37 INFO     [+] Creating indexes
+2026-12-10 09:49:37 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-10 09:49:37 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]1[/] rules
+2026-12-10 11:04:41 INFO     [+] Loading ruleset(s)
+2026-12-10 11:04:41 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/][/link]
+2026-12-10 11:04:41 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 11:04:41 INFO     [+] 1 rules loaded
+2026-12-10 11:04:41 INFO     [+] Checking prerequisites
+2026-12-10 11:04:41 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-10 11:04:41 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 11:04:41 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 11:04:41 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-10 11:04:41 INFO     [+] Processing events (streaming mode)
+2026-12-10 11:04:41 INFO     [+] Flattening: auto → cython
+2026-12-10 11:04:41 INFO     [+] Creating dynamic model
+2026-12-10 11:04:41 INFO     [+] Creating indexes
+2026-12-10 11:04:41 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-10 11:04:41 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]1[/] rules
+2026-12-10 11:05:00 INFO     [+] Loading ruleset(s)
+2026-12-10 11:05:00 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/][/link]
+2026-12-10 11:05:00 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 11:05:00 INFO     [+] 1 rules loaded
+2026-12-10 11:05:00 INFO     [+] Checking prerequisites
+2026-12-10 11:05:00 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-10 11:05:00 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-10 11:05:00 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 11:05:00 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link]
+2026-12-10 11:05:00 INFO     [+] Processing events (streaming mode)
+2026-12-10 11:05:00 INFO     [+] Flattening: auto → cython
+2026-12-10 11:05:00 INFO     [+] Creating dynamic model
+2026-12-10 11:05:00 INFO     [+] Creating indexes
+2026-12-10 11:05:00 INFO     [+] Total events processed: [magenta]6[/]
+2026-12-10 11:05:00 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link] - [yellow]1[/] rules
+2026-12-10 11:05:32 INFO     [+] Loading ruleset(s)
+2026-12-10 11:05:32 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/][/link]
+2026-12-10 11:05:32 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 11:05:32 INFO     [+] 1 rules loaded
+2026-12-10 11:05:32 INFO     [+] Checking prerequisites
+2026-12-10 11:05:32 INFO     [+] Auto-detected log type: [cyan]generic_xml[/] ([yellow]xml[/]) - confidence: [red]low[/]
+2026-12-10 11:05:32 WARNING  [yellow]   [!] Low confidence detection. Consider using explicit format flags (-j, -x, -S, -AU, etc.)[/]
+2026-12-10 11:05:32 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 11:05:32 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.xml][cyan]defender_sigma_synthetic.xml[/][/link]
+2026-12-10 11:05:32 INFO     [+] Processing events (streaming mode)
+2026-12-10 11:05:32 INFO     [+] Flattening: auto → cython
+2026-12-10 11:05:32 INFO     [+] Creating dynamic model
+2026-12-10 11:05:32 INFO     [+] Creating indexes
+2026-12-10 11:05:32 INFO     [+] Total events processed: [magenta]6[/]
+2026-12-10 11:05:32 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.xml][cyan]defender_sigma_synthetic.xml[/][/link] - [yellow]1[/] rules
+2026-12-10 11:07:28 INFO     [+] Loading ruleset(s)
+2026-12-10 11:07:28 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/][/link]
+2026-12-10 11:07:28 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 11:07:28 INFO     [+] 1 rules loaded
+2026-12-10 11:07:28 INFO     [+] Checking prerequisites
+2026-12-10 11:07:28 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-10 11:07:28 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-10 11:07:28 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 11:07:28 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link]
+2026-12-10 11:07:28 INFO     [+] Processing events (streaming mode)
+2026-12-10 11:07:28 INFO     [+] Flattening: auto → cython
+2026-12-10 11:07:28 INFO     [+] Creating dynamic model
+2026-12-10 11:07:28 INFO     [+] Creating indexes
+2026-12-10 11:07:28 INFO     [+] Total events processed: [magenta]6[/]
+2026-12-10 11:07:28 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link] - [yellow]1[/] rules
+2026-12-10 11:08:02 INFO     [+] Loading ruleset(s)
+2026-12-10 11:08:02 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/][/link]
+2026-12-10 11:08:02 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 11:08:02 INFO     [+] 1 rules loaded
+2026-12-10 11:08:02 INFO     [+] Checking prerequisites
+2026-12-10 11:08:02 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-10 11:08:02 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-10 11:08:02 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 11:08:02 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link]
+2026-12-10 11:08:02 INFO     [+] Processing events (streaming mode)
+2026-12-10 11:08:02 INFO     [+] Flattening: auto → cython
+2026-12-10 11:08:02 INFO     [+] Creating dynamic model
+2026-12-10 11:08:02 INFO     [+] Creating indexes
+2026-12-10 11:08:02 INFO     [+] Total events processed: [magenta]5[/]
+2026-12-10 11:08:02 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link] - [yellow]1[/] rules
+2026-12-10 11:08:36 INFO     [+] Loading ruleset(s)
+2026-12-10 11:08:36 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/][/link]
+2026-12-10 11:08:36 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 11:08:36 INFO     [+] 1 rules loaded
+2026-12-10 11:08:36 INFO     [+] Checking prerequisites
+2026-12-10 11:08:36 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-10 11:08:36 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-10 11:08:36 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 11:08:36 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link]
+2026-12-10 11:08:36 INFO     [+] Processing events (streaming mode)
+2026-12-10 11:08:36 INFO     [+] Flattening: auto → cython
+2026-12-10 11:08:36 INFO     [+] Creating dynamic model
+2026-12-10 11:08:36 INFO     [+] Creating indexes
+2026-12-10 11:08:36 INFO     [+] Total events processed: [magenta]5[/]
+2026-12-10 11:08:36 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link] - [yellow]1[/] rules
+2026-12-10 11:08:57 INFO     [+] Loading ruleset(s)
+2026-12-10 11:08:57 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/][/link]
+2026-12-10 11:08:57 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 11:08:57 INFO     [+] 1 rules loaded
+2026-12-10 11:08:57 INFO     [+] Checking prerequisites
+2026-12-10 11:08:57 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-10 11:08:57 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-10 11:08:57 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 11:08:57 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link]
+2026-12-10 11:08:57 INFO     [+] Processing events (streaming mode)
+2026-12-10 11:08:57 INFO     [+] Flattening: auto → cython
+2026-12-10 11:08:57 INFO     [+] Creating dynamic model
+2026-12-10 11:08:57 INFO     [+] Creating indexes
+2026-12-10 11:08:57 INFO     [+] Total events processed: [magenta]4[/]
+2026-12-10 11:08:57 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link] - [yellow]1[/] rules
+2026-12-10 11:09:04 INFO     [+] Loading ruleset(s)
+2026-12-10 11:09:04 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/][/link]
+2026-12-10 11:09:04 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 11:09:04 INFO     [+] 1 rules loaded
+2026-12-10 11:09:04 INFO     [+] Checking prerequisites
+2026-12-10 11:09:04 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-10 11:09:04 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-10 11:09:04 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 11:09:04 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link]
+2026-12-10 11:09:04 INFO     [+] Processing events (streaming mode)
+2026-12-10 11:09:04 INFO     [+] Flattening: auto → cython
+2026-12-10 11:09:04 INFO     [+] Creating dynamic model
+2026-12-10 11:09:04 INFO     [+] Creating indexes
+2026-12-10 11:09:04 INFO     [+] Total events processed: [magenta]5[/]
+2026-12-10 11:09:04 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link] - [yellow]1[/] rules
+2026-12-10 11:09:12 INFO     [+] Loading ruleset(s)
+2026-12-10 11:09:12 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable.yml[/][/link]
+2026-12-10 11:09:12 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 11:09:12 INFO     [+] 1 rules loaded
+2026-12-10 11:09:12 INFO     [+] Checking prerequisites
+2026-12-10 11:09:12 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-10 11:09:12 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-10 11:09:12 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 11:09:12 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link]
+2026-12-10 11:09:12 INFO     [+] Processing events (streaming mode)
+2026-12-10 11:09:12 INFO     [+] Flattening: auto → cython
+2026-12-10 11:09:12 INFO     [+] Creating dynamic model
+2026-12-10 11:09:12 INFO     [+] Creating indexes
+2026-12-10 11:09:12 INFO     [+] Total events processed: [magenta]6[/]
+2026-12-10 11:09:12 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link] - [yellow]1[/] rules
+2026-12-10 11:20:39 INFO     [+] Loading ruleset(s)
+2026-12-10 11:20:39 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable_ps_script.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable_ps_script.yml[/][/link]
+2026-12-10 11:20:39 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 11:20:39 INFO     [+] 1 rules loaded
+2026-12-10 11:20:39 INFO     [+] Checking prerequisites
+2026-12-10 11:20:39 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-10 11:20:39 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 11:20:39 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 11:20:39 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-10 11:20:39 INFO     [+] Processing events (streaming mode)
+2026-12-10 11:20:39 INFO     [+] Flattening: auto → cython
+2026-12-10 11:20:39 INFO     [+] Creating dynamic model
+2026-12-10 11:20:39 INFO     [+] Creating indexes
+2026-12-10 11:20:39 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-10 11:20:39 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]1[/] rules
+2026-12-10 11:22:54 INFO     [+] Loading ruleset(s)
+2026-12-10 11:22:54 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable_ps_script.yml][cyan]rules/T1685_Set-MpPreference_Add-MpPreference_defender_disable_ps_script.yml[/][/link]
+2026-12-10 11:22:54 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 11:22:54 INFO     [+] 1 rules loaded
+2026-12-10 11:22:54 INFO     [+] Checking prerequisites
+2026-12-10 11:22:54 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-10 11:22:54 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 11:22:54 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 11:22:54 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-10 11:22:54 INFO     [+] Processing events (streaming mode)
+2026-12-10 11:22:54 INFO     [+] Flattening: auto → cython
+2026-12-10 11:22:54 INFO     [+] Creating dynamic model
+2026-12-10 11:22:54 INFO     [+] Creating indexes
+2026-12-10 11:22:54 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-10 11:22:54 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]1[/] rules
+2026-12-10 11:40:40 INFO     [+] Loading ruleset(s)
+2026-12-10 11:40:40 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_Add-MpPreference.yml][cyan]rules/T1685_Defender_Tampering_Add-MpPreference.yml[/][/link]
+2026-12-10 11:40:40 INFO     [green]\[✓][/] Converted [cyan]0[/] rules [dim](1 failed)[/]
+2026-12-10 11:40:40 ERROR    [red]    [-] No rules to execute ![/]
+2026-12-10 11:40:40 ERROR    [red]    [-] No rules to execute: check the ruleset(s) given to [cyan]--ruleset[/][/]
+2026-12-10 11:41:26 INFO     [+] Loading ruleset(s)
+2026-12-10 11:41:26 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_Add-MpPreference.yml][cyan]rules/T1685_Defender_Tampering_Add-MpPreference.yml[/][/link]
+2026-12-10 11:41:26 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 11:41:26 INFO     [+] 1 rules loaded
+2026-12-10 11:41:26 INFO     [+] Checking prerequisites
+2026-12-10 11:41:26 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-10 11:41:26 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-10 11:41:26 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 11:41:26 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link]
+2026-12-10 11:41:26 INFO     [+] Processing events (streaming mode)
+2026-12-10 11:41:26 INFO     [+] Flattening: auto → cython
+2026-12-10 11:41:26 INFO     [+] Creating dynamic model
+2026-12-10 11:41:26 INFO     [+] Creating indexes
+2026-12-10 11:41:26 INFO     [+] Total events processed: [magenta]6[/]
+2026-12-10 11:41:26 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link] - [yellow]1[/] rules
+2026-12-10 11:41:54 INFO     [+] Loading ruleset(s)
+2026-12-10 11:41:54 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_Add-MpPreference.yml][cyan]rules/T1685_Defender_Tampering_Add-MpPreference.yml[/][/link]
+2026-12-10 11:41:54 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 11:41:54 INFO     [+] 1 rules loaded
+2026-12-10 11:41:54 INFO     [+] Checking prerequisites
+2026-12-10 11:41:54 INFO     [+] Auto-detected log type: [cyan]generic_xml[/] ([yellow]xml[/]) - confidence: [red]low[/]
+2026-12-10 11:41:54 WARNING  [yellow]   [!] Low confidence detection. Consider using explicit format flags (-j, -x, -S, -AU, etc.)[/]
+2026-12-10 11:41:54 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 11:41:54 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.xml][cyan]defender_sigma_synthetic.xml[/][/link]
+2026-12-10 11:41:54 INFO     [+] Processing events (streaming mode)
+2026-12-10 11:41:54 INFO     [+] Flattening: auto → cython
+2026-12-10 11:41:54 INFO     [+] Creating dynamic model
+2026-12-10 11:41:54 INFO     [+] Creating indexes
+2026-12-10 11:41:54 INFO     [+] Total events processed: [magenta]6[/]
+2026-12-10 11:41:54 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.xml][cyan]defender_sigma_synthetic.xml[/][/link] - [yellow]1[/] rules
+2026-12-10 11:42:08 INFO     [+] Loading ruleset(s)
+2026-12-10 11:42:08 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_Add-MpPreference.yml][cyan]rules/T1685_Defender_Tampering_Add-MpPreference.yml[/][/link]
+2026-12-10 11:42:08 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 11:42:08 INFO     [+] 1 rules loaded
+2026-12-10 11:42:08 INFO     [+] Checking prerequisites
+2026-12-10 11:42:08 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-10 11:42:08 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 11:42:08 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 11:42:09 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-10 11:42:09 INFO     [+] Processing events (streaming mode)
+2026-12-10 11:42:09 INFO     [+] Flattening: auto → cython
+2026-12-10 11:42:09 INFO     [+] Creating dynamic model
+2026-12-10 11:42:09 INFO     [+] Creating indexes
+2026-12-10 11:42:09 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-10 11:42:09 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]1[/] rules
+2026-12-10 11:42:17 INFO     [+] Loading ruleset(s)
+2026-12-10 11:42:17 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_Add-MpPreference.yml][cyan]rules/T1685_Defender_Tampering_Add-MpPreference.yml[/][/link]
+2026-12-10 11:42:17 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 11:42:17 INFO     [+] 1 rules loaded
+2026-12-10 11:42:17 INFO     [+] Checking prerequisites
+2026-12-10 11:42:17 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-10 11:42:17 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 11:42:17 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 11:42:17 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/sysmon_10_1_memdump_comsvcs_minidump.evtx][cyan]sysmon_10_1_memdump_comsvcs_minidump.evtx[/][/link]
+2026-12-10 11:42:17 INFO     [+] Processing events (streaming mode)
+2026-12-10 11:42:17 INFO     [+] Flattening: auto → cython
+2026-12-10 11:42:17 INFO     [+] Creating dynamic model
+2026-12-10 11:42:17 INFO     [+] Creating indexes
+2026-12-10 11:42:17 INFO     [+] Total events processed: [magenta]6[/]
+2026-12-10 11:42:17 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/sysmon_10_1_memdump_comsvcs_minidump.evtx][cyan]sysmon_10_1_memdump_comsvcs_minidump.evtx[/][/link] - [yellow]1[/] rules
+2026-12-10 11:42:23 INFO     [+] Loading ruleset(s)
+2026-12-10 11:42:23 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_Add-MpPreference.yml][cyan]rules/T1685_Defender_Tampering_Add-MpPreference.yml[/][/link]
+2026-12-10 11:42:23 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 11:42:23 INFO     [+] 1 rules loaded
+2026-12-10 11:42:23 INFO     [+] Checking prerequisites
+2026-12-10 11:42:23 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-10 11:42:23 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 11:42:23 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 11:42:23 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx][cyan]sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx[/][/link]
+2026-12-10 11:42:23 INFO     [+] Processing events (streaming mode)
+2026-12-10 11:42:23 INFO     [+] Flattening: auto → cython
+2026-12-10 11:42:23 INFO     [+] Creating dynamic model
+2026-12-10 11:42:23 INFO     [+] Creating indexes
+2026-12-10 11:42:23 INFO     [+] Total events processed: [magenta]2[/]
+2026-12-10 11:42:23 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx][cyan]sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx[/][/link] - [yellow]1[/] rules
+2026-12-10 11:42:42 INFO     [+] Loading ruleset(s)
+2026-12-10 11:42:42 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_Add-MpPreference.yml][cyan]rules/T1685_Defender_Tampering_Add-MpPreference.yml[/][/link]
+2026-12-10 11:42:42 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 11:42:42 INFO     [+] 1 rules loaded
+2026-12-10 11:42:42 INFO     [+] Checking prerequisites
+2026-12-10 11:42:42 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-10 11:42:42 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 11:42:42 INFO     [+] Executor: thread (files below the 50 MiB average process threshold)
+2026-12-10 11:42:42 INFO     [+] Processed: [cyan]3[/] files │ [magenta]58[/] events │ [yellow]0.1s[/]
+2026-12-10 11:42:59 INFO     [+] Loading ruleset(s)
+2026-12-10 11:42:59 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_Add-MpPreference.yml][cyan]rules/T1685_Defender_Tampering_Add-MpPreference.yml[/][/link]
+2026-12-10 11:42:59 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 11:42:59 INFO     [+] 1 rules loaded
+2026-12-10 11:42:59 INFO     [+] Checking prerequisites
+2026-12-10 11:42:59 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-10 11:42:59 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-10 11:42:59 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 11:42:59 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link]
+2026-12-10 11:42:59 INFO     [+] Processing events (streaming mode)
+2026-12-10 11:42:59 INFO     [+] Flattening: auto → cython
+2026-12-10 11:42:59 INFO     [+] Creating dynamic model
+2026-12-10 11:42:59 INFO     [+] Creating indexes
+2026-12-10 11:42:59 INFO     [+] Total events processed: [magenta]6[/]
+2026-12-10 11:42:59 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link] - [yellow]1[/] rules
+2026-12-10 11:43:10 INFO     [+] Loading ruleset(s)
+2026-12-10 11:43:10 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_Set-MpPreference_PowerShell_Script_Block.yml][cyan]rules/T1685_Defender_Tampering_Set-MpPreference_PowerShell_Script_Block.yml[/][/link]
+2026-12-10 11:43:10 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 11:43:10 INFO     [+] 1 rules loaded
+2026-12-10 11:43:10 INFO     [+] Checking prerequisites
+2026-12-10 11:43:11 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-10 11:43:11 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 11:43:11 INFO     [+] Executor: thread (files below the 50 MiB average process threshold)
+2026-12-10 11:43:11 INFO     [+] Processed: [cyan]3[/] files │ [magenta]58[/] events │ [yellow]0.1s[/]
+2026-12-10 11:43:30 INFO     [+] Loading ruleset(s)
+2026-12-10 11:43:30 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_Set-MpPreference.yml][cyan]rules/T1685_Defender_Tampering_Set-MpPreference.yml[/][/link]
+2026-12-10 11:43:30 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 11:43:30 INFO     [+] 1 rules loaded
+2026-12-10 11:43:30 INFO     [+] Checking prerequisites
+2026-12-10 11:43:30 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-10 11:43:30 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 11:43:30 INFO     [+] Executor: thread (files below the 50 MiB average process threshold)
+2026-12-10 11:43:30 INFO     [+] Processed: [cyan]3[/] files │ [magenta]58[/] events │ [yellow]0.1s[/]
+2026-12-10 11:43:38 INFO     [+] Loading ruleset(s)
+2026-12-10 11:43:38 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_Set-MpPreference.yml][cyan]rules/T1685_Defender_Tampering_Set-MpPreference.yml[/][/link]
+2026-12-10 11:43:38 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 11:43:38 INFO     [+] 1 rules loaded
+2026-12-10 11:43:38 INFO     [+] Checking prerequisites
+2026-12-10 11:43:38 INFO     [+] Auto-detected log type: [cyan]generic_xml[/] ([yellow]xml[/]) - confidence: [red]low[/]
+2026-12-10 11:43:38 WARNING  [yellow]   [!] Low confidence detection. Consider using explicit format flags (-j, -x, -S, -AU, etc.)[/]
+2026-12-10 11:43:38 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 11:43:38 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.xml][cyan]defender_sigma_synthetic.xml[/][/link]
+2026-12-10 11:43:38 INFO     [+] Processing events (streaming mode)
+2026-12-10 11:43:38 INFO     [+] Flattening: auto → cython
+2026-12-10 11:43:38 INFO     [+] Creating dynamic model
+2026-12-10 11:43:38 INFO     [+] Creating indexes
+2026-12-10 11:43:38 INFO     [+] Total events processed: [magenta]6[/]
+2026-12-10 11:43:38 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.xml][cyan]defender_sigma_synthetic.xml[/][/link] - [yellow]1[/] rules
+2026-12-10 11:43:44 INFO     [+] Loading ruleset(s)
+2026-12-10 11:43:44 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_Set-MpPreference.yml][cyan]rules/T1685_Defender_Tampering_Set-MpPreference.yml[/][/link]
+2026-12-10 11:43:44 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 11:43:44 INFO     [+] 1 rules loaded
+2026-12-10 11:43:44 INFO     [+] Checking prerequisites
+2026-12-10 11:43:44 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-10 11:43:44 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-10 11:43:44 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 11:43:44 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link]
+2026-12-10 11:43:44 INFO     [+] Processing events (streaming mode)
+2026-12-10 11:43:44 INFO     [+] Flattening: auto → cython
+2026-12-10 11:43:44 INFO     [+] Creating dynamic model
+2026-12-10 11:43:44 INFO     [+] Creating indexes
+2026-12-10 11:43:44 INFO     [+] Total events processed: [magenta]6[/]
+2026-12-10 11:43:44 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link] - [yellow]1[/] rules
+2026-12-10 14:34:49 INFO     [+] Loading ruleset(s)
+2026-12-10 14:34:49 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_EventID_5007.yml][cyan]rules/T1685_Defender_Tampering_EventID_5007.yml[/][/link]
+2026-12-10 14:34:49 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 14:34:49 INFO     [+] 1 rules loaded
+2026-12-10 14:34:49 INFO     [+] Event filter enabled: [cyan]1[/] channels
+2026-12-10 14:34:49 INFO     [+]   any EventID allowed on: [cyan]Microsoft-Windows-Windows Defender/Operational[/]
+2026-12-10 14:34:49 INFO     [+] Checking prerequisites
+2026-12-10 14:34:49 INFO     [+] Auto-detected log type: [cyan]windows_evtx_xml[/] ([yellow]xml[/]) - confidence: [yellow]medium[/]
+2026-12-10 14:34:49 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 14:34:49 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 14:34:49 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/windefend_5007_disables.xml][cyan]windefend_5007_disables.xml[/][/link]
+2026-12-10 14:34:49 INFO     [+] Processing events (streaming mode)
+2026-12-10 14:34:50 INFO     [+] Flattening: auto → cython
+2026-12-10 14:34:50 INFO     [+] Creating dynamic model
+2026-12-10 14:34:50 INFO     [+] Creating indexes
+2026-12-10 14:34:50 INFO     [+] Total events processed: [magenta]1[/] ([dim]0 filtered out by log source[/])
+2026-12-10 14:34:50 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/windefend_5007_disables.xml][cyan]windefend_5007_disables.xml[/][/link] - [yellow]1[/] rules
+2026-12-10 14:35:21 INFO     [+] Loading ruleset(s)
+2026-12-10 14:35:21 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_EventID_5007.yml][cyan]rules/T1685_Defender_Tampering_EventID_5007.yml[/][/link]
+2026-12-10 14:35:21 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 14:35:21 INFO     [+] 1 rules loaded
+2026-12-10 14:35:21 INFO     [+] Event filter enabled: [cyan]1[/] channels
+2026-12-10 14:35:21 INFO     [+]   any EventID allowed on: [cyan]Microsoft-Windows-Windows Defender/Operational[/]
+2026-12-10 14:35:21 INFO     [+] Checking prerequisites
+2026-12-10 14:35:21 INFO     [+] Auto-detected log type: [cyan]windows_evtx_xml[/] ([yellow]xml[/]) - confidence: [yellow]medium[/]
+2026-12-10 14:35:21 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 14:35:21 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 14:35:21 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/windefend_5007_exclusions.xml][cyan]windefend_5007_exclusions.xml[/][/link]
+2026-12-10 14:35:21 INFO     [+] Processing events (streaming mode)
+2026-12-10 14:35:21 INFO     [+] Flattening: auto → cython
+2026-12-10 14:35:21 INFO     [+] Creating dynamic model
+2026-12-10 14:35:21 INFO     [+] Creating indexes
+2026-12-10 14:35:21 INFO     [+] Total events processed: [magenta]1[/] ([dim]0 filtered out by log source[/])
+2026-12-10 14:35:21 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/windefend_5007_exclusions.xml][cyan]windefend_5007_exclusions.xml[/][/link] - [yellow]1[/] rules
+2026-12-10 14:35:26 INFO     [+] Loading ruleset(s)
+2026-12-10 14:35:26 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_EventID_5007.yml][cyan]rules/T1685_Defender_Tampering_EventID_5007.yml[/][/link]
+2026-12-10 14:35:26 INFO     [green]\[✓][/] Converted [cyan]0[/] rules [dim](1 failed)[/]
+2026-12-10 14:35:26 ERROR    [red]    [-] No rules to execute ![/]
+2026-12-10 14:35:26 ERROR    [red]    [-] No rules to execute: check the ruleset(s) given to [cyan]--ruleset[/][/]
+2026-12-10 14:42:20 INFO     [+] Loading ruleset(s)
+2026-12-10 14:42:20 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_EventID_5007.yml][cyan]rules/T1685_Defender_Tampering_EventID_5007.yml[/][/link]
+2026-12-10 14:42:20 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 14:42:20 INFO     [+] 1 rules loaded
+2026-12-10 14:42:20 INFO     [+] Event filter enabled: [cyan]1[/] channels, [cyan]1[/] EventID-bounded ([cyan]1[/] channel/eventID pairs)
+2026-12-10 14:42:20 INFO     [+] Checking prerequisites
+2026-12-10 14:42:20 INFO     [+] Auto-detected log type: [cyan]windows_evtx_xml[/] ([yellow]xml[/]) - confidence: [yellow]medium[/]
+2026-12-10 14:42:20 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 14:42:20 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 14:42:20 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/windefend_5007_exclusions.xml][cyan]windefend_5007_exclusions.xml[/][/link]
+2026-12-10 14:42:20 INFO     [+] Processing events (streaming mode)
+2026-12-10 14:42:20 INFO     [+] Flattening: auto → cython
+2026-12-10 14:42:20 INFO     [+] Creating dynamic model
+2026-12-10 14:42:20 INFO     [+] Creating indexes
+2026-12-10 14:42:20 INFO     [+] Total events processed: [magenta]1[/] ([dim]0 filtered out by log source[/])
+2026-12-10 14:42:20 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/windefend_5007_exclusions.xml][cyan]windefend_5007_exclusions.xml[/][/link] - [yellow]1[/] rules
+2026-12-10 14:43:17 INFO     [+] Loading ruleset(s)
+2026-12-10 14:43:17 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_EventID_5007.yml][cyan]rules/T1685_Defender_Tampering_EventID_5007.yml[/][/link]
+2026-12-10 14:43:17 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 14:43:17 INFO     [+] 1 rules loaded
+2026-12-10 14:43:17 INFO     [+] Event filter enabled: [cyan]1[/] channels, [cyan]1[/] EventID-bounded ([cyan]1[/] channel/eventID pairs)
+2026-12-10 14:43:17 INFO     [+] Checking prerequisites
+2026-12-10 14:43:18 INFO     [+] Auto-detected log type: [cyan]windows_evtx_xml[/] ([yellow]xml[/]) - confidence: [yellow]medium[/]
+2026-12-10 14:43:18 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 14:43:18 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 14:43:18 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/windefend_5007_exclusions.xml][cyan]windefend_5007_exclusions.xml[/][/link]
+2026-12-10 14:43:18 INFO     [+] Processing events (streaming mode)
+2026-12-10 14:43:18 INFO     [+] Flattening: auto → cython
+2026-12-10 14:43:18 INFO     [+] Creating dynamic model
+2026-12-10 14:43:18 INFO     [+] Creating indexes
+2026-12-10 14:43:18 INFO     [+] Total events processed: [magenta]1[/] ([dim]0 filtered out by log source[/])
+2026-12-10 14:43:18 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/windefend_5007_exclusions.xml][cyan]windefend_5007_exclusions.xml[/][/link] - [yellow]1[/] rules
+2026-12-10 14:43:24 INFO     [+] Loading ruleset(s)
+2026-12-10 14:43:24 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_EventID_5007.yml][cyan]rules/T1685_Defender_Tampering_EventID_5007.yml[/][/link]
+2026-12-10 14:43:24 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 14:43:24 INFO     [+] 1 rules loaded
+2026-12-10 14:43:24 INFO     [+] Event filter enabled: [cyan]1[/] channels, [cyan]1[/] EventID-bounded ([cyan]1[/] channel/eventID pairs)
+2026-12-10 14:43:24 INFO     [+] Checking prerequisites
+2026-12-10 14:43:24 INFO     [+] Auto-detected log type: [cyan]windows_evtx_xml[/] ([yellow]xml[/]) - confidence: [yellow]medium[/]
+2026-12-10 14:43:24 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 14:43:24 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 14:43:24 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/windefend_5007_disables.xml][cyan]windefend_5007_disables.xml[/][/link]
+2026-12-10 14:43:24 INFO     [+] Processing events (streaming mode)
+2026-12-10 14:43:24 INFO     [+] Flattening: auto → cython
+2026-12-10 14:43:24 INFO     [+] Creating dynamic model
+2026-12-10 14:43:24 INFO     [+] Creating indexes
+2026-12-10 14:43:24 INFO     [+] Total events processed: [magenta]1[/] ([dim]0 filtered out by log source[/])
+2026-12-10 14:43:24 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/windefend_5007_disables.xml][cyan]windefend_5007_disables.xml[/][/link] - [yellow]1[/] rules
+2026-12-10 14:44:38 INFO     [+] Loading ruleset(s)
+2026-12-10 14:44:38 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_EventID_5007.yml][cyan]rules/T1685_Defender_Tampering_EventID_5007.yml[/][/link]
+2026-12-10 14:44:38 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 14:44:38 INFO     [+] 1 rules loaded
+2026-12-10 14:44:38 INFO     [+] Event filter enabled: [cyan]1[/] channels, [cyan]1[/] EventID-bounded ([cyan]1[/] channel/eventID pairs)
+2026-12-10 14:44:38 INFO     [+] Checking prerequisites
+2026-12-10 14:44:38 INFO     [+] Auto-detected log type: [cyan]windows_evtx_xml[/] ([yellow]xml[/]) - confidence: [yellow]medium[/]
+2026-12-10 14:44:38 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 14:44:38 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 14:44:38 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/windefend_5007_disables.xml][cyan]windefend_5007_disables.xml[/][/link]
+2026-12-10 14:44:38 INFO     [+] Processing events (streaming mode)
+2026-12-10 14:44:38 INFO     [+] Flattening: auto → cython
+2026-12-10 14:44:38 INFO     [+] Creating dynamic model
+2026-12-10 14:44:39 INFO     [+] Creating indexes
+2026-12-10 14:44:39 INFO     [+] Total events processed: [magenta]1[/] ([dim]0 filtered out by log source[/])
+2026-12-10 14:44:39 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/windefend_5007_disables.xml][cyan]windefend_5007_disables.xml[/][/link] - [yellow]1[/] rules
+2026-12-10 14:44:46 INFO     [+] Loading ruleset(s)
+2026-12-10 14:44:46 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_EventID_5007.yml][cyan]rules/T1685_Defender_Tampering_EventID_5007.yml[/][/link]
+2026-12-10 14:44:46 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 14:44:46 INFO     [+] 1 rules loaded
+2026-12-10 14:44:46 INFO     [+] Event filter enabled: [cyan]1[/] channels, [cyan]1[/] EventID-bounded ([cyan]1[/] channel/eventID pairs)
+2026-12-10 14:44:46 INFO     [+] Checking prerequisites
+2026-12-10 14:44:46 INFO     [+] Auto-detected log type: [cyan]windows_evtx_xml[/] ([yellow]xml[/]) - confidence: [yellow]medium[/]
+2026-12-10 14:44:46 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 14:44:46 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 14:44:46 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/windefend_5007_disables.xml][cyan]windefend_5007_disables.xml[/][/link]
+2026-12-10 14:44:46 INFO     [+] Processing events (streaming mode)
+2026-12-10 14:44:46 INFO     [+] Flattening: auto → cython
+2026-12-10 14:44:46 INFO     [+] Creating dynamic model
+2026-12-10 14:44:46 INFO     [+] Creating indexes
+2026-12-10 14:44:46 INFO     [+] Total events processed: [magenta]1[/] ([dim]0 filtered out by log source[/])
+2026-12-10 14:44:46 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/windefend_5007_disables.xml][cyan]windefend_5007_disables.xml[/][/link] - [yellow]1[/] rules
+2026-12-10 14:45:07 INFO     [+] Loading ruleset(s)
+2026-12-10 14:45:07 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_EventID_5007.yml][cyan]rules/T1685_Defender_Tampering_EventID_5007.yml[/][/link]
+2026-12-10 14:45:07 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 14:45:07 INFO     [+] 1 rules loaded
+2026-12-10 14:45:07 INFO     [+] Event filter enabled: [cyan]1[/] channels, [cyan]1[/] EventID-bounded ([cyan]1[/] channel/eventID pairs)
+2026-12-10 14:45:07 INFO     [+] Checking prerequisites
+2026-12-10 14:45:07 INFO     [+] Auto-detected log type: [cyan]windows_evtx_xml[/] ([yellow]xml[/]) - confidence: [yellow]medium[/]
+2026-12-10 14:45:07 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 14:45:07 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 14:45:07 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/windefend_5007_disables.xml][cyan]windefend_5007_disables.xml[/][/link]
+2026-12-10 14:45:07 INFO     [+] Processing events (streaming mode)
+2026-12-10 14:45:07 INFO     [+] Flattening: auto → cython
+2026-12-10 14:45:07 INFO     [+] Creating dynamic model
+2026-12-10 14:45:07 INFO     [+] Creating indexes
+2026-12-10 14:45:07 INFO     [+] Total events processed: [magenta]1[/] ([dim]0 filtered out by log source[/])
+2026-12-10 14:45:07 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/windefend_5007_disables.xml][cyan]windefend_5007_disables.xml[/][/link] - [yellow]1[/] rules
+2026-12-10 14:45:14 INFO     [+] Loading ruleset(s)
+2026-12-10 14:45:14 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_EventID_5007.yml][cyan]rules/T1685_Defender_Tampering_EventID_5007.yml[/][/link]
+2026-12-10 14:45:14 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 14:45:14 INFO     [+] 1 rules loaded
+2026-12-10 14:45:14 INFO     [+] Event filter enabled: [cyan]1[/] channels, [cyan]1[/] EventID-bounded ([cyan]1[/] channel/eventID pairs)
+2026-12-10 14:45:14 INFO     [+] Checking prerequisites
+2026-12-10 14:45:14 INFO     [+] Auto-detected log type: [cyan]windows_evtx_xml[/] ([yellow]xml[/]) - confidence: [yellow]medium[/]
+2026-12-10 14:45:14 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 14:45:14 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 14:45:14 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/windefend_5007_disables.xml][cyan]windefend_5007_disables.xml[/][/link]
+2026-12-10 14:45:14 INFO     [+] Processing events (streaming mode)
+2026-12-10 14:45:14 INFO     [+] Flattening: auto → cython
+2026-12-10 14:45:14 INFO     [+] Creating dynamic model
+2026-12-10 14:45:14 INFO     [+] Creating indexes
+2026-12-10 14:45:14 INFO     [+] Total events processed: [magenta]1[/] ([dim]0 filtered out by log source[/])
+2026-12-10 14:45:14 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/windefend_5007_disables.xml][cyan]windefend_5007_disables.xml[/][/link] - [yellow]1[/] rules
+2026-12-10 14:45:19 INFO     [+] Loading ruleset(s)
+2026-12-10 14:45:19 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_EventID_5007.yml][cyan]rules/T1685_Defender_Tampering_EventID_5007.yml[/][/link]
+2026-12-10 14:45:19 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 14:45:19 INFO     [+] 1 rules loaded
+2026-12-10 14:45:19 INFO     [+] Event filter enabled: [cyan]1[/] channels, [cyan]1[/] EventID-bounded ([cyan]1[/] channel/eventID pairs)
+2026-12-10 14:45:19 INFO     [+] Checking prerequisites
+2026-12-10 14:45:19 INFO     [+] Auto-detected log type: [cyan]windows_evtx_xml[/] ([yellow]xml[/]) - confidence: [yellow]medium[/]
+2026-12-10 14:45:19 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 14:45:19 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 14:45:19 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/windefend_5007_disables.xml][cyan]windefend_5007_disables.xml[/][/link]
+2026-12-10 14:45:19 INFO     [+] Processing events (streaming mode)
+2026-12-10 14:45:19 INFO     [+] Flattening: auto → cython
+2026-12-10 14:45:19 INFO     [+] Creating dynamic model
+2026-12-10 14:45:19 INFO     [+] Creating indexes
+2026-12-10 14:45:19 INFO     [+] Total events processed: [magenta]1[/] ([dim]0 filtered out by log source[/])
+2026-12-10 14:45:19 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/windefend_5007_disables.xml][cyan]windefend_5007_disables.xml[/][/link] - [yellow]1[/] rules
+2026-12-10 14:45:51 INFO     [+] Loading ruleset(s)
+2026-12-10 14:45:51 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_EventID_5007.yml][cyan]rules/T1685_Defender_Tampering_EventID_5007.yml[/][/link]
+2026-12-10 14:45:51 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 14:45:51 INFO     [+] 1 rules loaded
+2026-12-10 14:45:51 INFO     [+] Event filter enabled: [cyan]1[/] channels, [cyan]1[/] EventID-bounded ([cyan]1[/] channel/eventID pairs)
+2026-12-10 14:45:51 INFO     [+] Checking prerequisites
+2026-12-10 14:45:51 INFO     [+] Auto-detected log type: [cyan]windows_evtx_xml[/] ([yellow]xml[/]) - confidence: [yellow]medium[/]
+2026-12-10 14:45:51 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 14:45:51 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 14:45:51 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/windefend_5007_exclusions.xml][cyan]windefend_5007_exclusions.xml[/][/link]
+2026-12-10 14:45:51 INFO     [+] Processing events (streaming mode)
+2026-12-10 14:45:51 INFO     [+] Flattening: auto → cython
+2026-12-10 14:45:51 INFO     [+] Creating dynamic model
+2026-12-10 14:45:51 INFO     [+] Creating indexes
+2026-12-10 14:45:51 INFO     [+] Total events processed: [magenta]1[/] ([dim]0 filtered out by log source[/])
+2026-12-10 14:45:51 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/windefend_5007_exclusions.xml][cyan]windefend_5007_exclusions.xml[/][/link] - [yellow]1[/] rules
+2026-12-10 14:48:55 INFO     [+] Loading ruleset(s)
+2026-12-10 14:48:55 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_EventID_5007.yml][cyan]rules/T1685_Defender_Tampering_EventID_5007.yml[/][/link]
+2026-12-10 14:48:55 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 14:48:55 INFO     [+] 1 rules loaded
+2026-12-10 14:48:55 INFO     [+] Event filter enabled: [cyan]1[/] channels, [cyan]1[/] EventID-bounded ([cyan]1[/] channel/eventID pairs)
+2026-12-10 14:48:55 INFO     [+] Checking prerequisites
+2026-12-10 14:48:55 INFO     [+] Auto-detected log type: [cyan]windows_evtx_xml[/] ([yellow]xml[/]) - confidence: [yellow]medium[/]
+2026-12-10 14:48:55 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 14:48:55 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 14:48:55 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/windefend_5007_exclusions.xml][cyan]windefend_5007_exclusions.xml[/][/link]
+2026-12-10 14:48:55 INFO     [+] Processing events (streaming mode)
+2026-12-10 14:48:55 INFO     [+] Flattening: auto → cython
+2026-12-10 14:48:55 INFO     [+] Creating dynamic model
+2026-12-10 14:48:55 INFO     [+] Creating indexes
+2026-12-10 14:48:55 INFO     [+] Total events processed: [magenta]1[/] ([dim]0 filtered out by log source[/])
+2026-12-10 14:48:55 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/windefend_5007_exclusions.xml][cyan]windefend_5007_exclusions.xml[/][/link] - [yellow]1[/] rules
+2026-12-10 14:49:39 INFO     [+] Loading ruleset(s)
+2026-12-10 14:49:39 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_EventID_5007.yml][cyan]rules/T1685_Defender_Tampering_EventID_5007.yml[/][/link]
+2026-12-10 14:49:39 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 14:49:39 INFO     [+] 1 rules loaded
+2026-12-10 14:49:39 INFO     [+] Event filter enabled: [cyan]1[/] channels, [cyan]1[/] EventID-bounded ([cyan]1[/] channel/eventID pairs)
+2026-12-10 14:49:39 INFO     [+] Checking prerequisites
+2026-12-10 14:49:39 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-10 14:49:39 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 14:49:39 INFO     [+] Executor: thread (files below the 50 MiB average process threshold)
+2026-12-10 14:49:39 INFO     [+] Processed: [cyan]3[/] files │ [magenta]0[/] events │ [yellow]0.1s[/]
+2026-12-10 14:49:39 INFO     [+] Total events processed: [magenta]0[/] ([dim]58 filtered out by log source[/])
+2026-12-10 14:49:54 INFO     [+] Loading ruleset(s)
+2026-12-10 14:49:54 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_EventID_5007.yml][cyan]rules/T1685_Defender_Tampering_EventID_5007.yml[/][/link]
+2026-12-10 14:49:54 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 14:49:54 INFO     [+] 1 rules loaded
+2026-12-10 14:49:54 INFO     [+] Event filter enabled: [cyan]1[/] channels, [cyan]1[/] EventID-bounded ([cyan]1[/] channel/eventID pairs)
+2026-12-10 14:49:54 INFO     [+] Checking prerequisites
+2026-12-10 14:49:54 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-10 14:49:54 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-10 14:49:54 INFO     [+] Executor: thread (files below the 50 MiB average process threshold)
+2026-12-10 14:49:54 INFO     [+] Processed: [cyan]3[/] files │ [magenta]0[/] events │ [yellow]0.1s[/]
+2026-12-10 14:49:54 INFO     [+] Total events processed: [magenta]0[/] ([dim]58 filtered out by log source[/])
+2026-12-10 14:50:17 INFO     [+] Loading ruleset(s)
+2026-12-10 14:50:17 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_EventID_5007.yml][cyan]rules/T1685_Defender_Tampering_EventID_5007.yml[/][/link]
+2026-12-10 14:50:17 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 14:50:17 INFO     [+] 1 rules loaded
+2026-12-10 14:50:17 INFO     [+] Event filter enabled: [cyan]1[/] channels, [cyan]1[/] EventID-bounded ([cyan]1[/] channel/eventID pairs)
+2026-12-10 14:50:17 INFO     [+] Checking prerequisites
+2026-12-10 14:50:17 INFO     [+] Auto-detected log type: [cyan]generic_xml[/] ([yellow]xml[/]) - confidence: [red]low[/]
+2026-12-10 14:50:17 WARNING  [yellow]   [!] Low confidence detection. Consider using explicit format flags (-j, -x, -S, -AU, etc.)[/]
+2026-12-10 14:50:17 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 14:50:17 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.xml][cyan]defender_sigma_synthetic.xml[/][/link]
+2026-12-10 14:50:17 INFO     [+] Processing events (streaming mode)
+2026-12-10 14:50:17 INFO     [+] Flattening: auto → cython
+2026-12-10 14:50:17 INFO     [+] Creating dynamic model
+2026-12-10 14:50:17 INFO     [+] Creating indexes
+2026-12-10 14:50:17 INFO     [+] Total events processed: [magenta]0[/] ([dim]6 filtered out by log source[/])
+2026-12-10 14:50:17 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.xml][cyan]defender_sigma_synthetic.xml[/][/link] - [yellow]1[/] rules
+2026-12-10 14:50:35 INFO     [+] Loading ruleset(s)
+2026-12-10 14:50:35 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Tampering_EventID_5007.yml][cyan]rules/T1685_Defender_Tampering_EventID_5007.yml[/][/link]
+2026-12-10 14:50:35 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-10 14:50:35 INFO     [+] 1 rules loaded
+2026-12-10 14:50:35 INFO     [+] Event filter enabled: [cyan]1[/] channels, [cyan]1[/] EventID-bounded ([cyan]1[/] channel/eventID pairs)
+2026-12-10 14:50:35 INFO     [+] Checking prerequisites
+2026-12-10 14:50:35 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-10 14:50:35 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-10 14:50:35 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-10 14:50:35 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link]
+2026-12-10 14:50:35 INFO     [+] Processing events (streaming mode)
+2026-12-10 14:50:35 INFO     [+] Flattening: auto → cython
+2026-12-10 14:50:35 INFO     [+] Creating dynamic model
+2026-12-10 14:50:35 INFO     [+] Creating indexes
+2026-12-10 14:50:35 INFO     [+] Total events processed: [magenta]0[/] ([dim]6 filtered out by log source[/])
+2026-12-10 14:50:35 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link] - [yellow]1[/] rules
+2026-12-11 15:51:16 INFO     [+] Loading ruleset(s)
+2026-12-11 15:51:16 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Disable.yml][cyan]rules/T1685_Defender_Disable.yml[/][/link]
+2026-12-11 15:51:17 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-11 15:51:17 INFO     [+] 1 rules loaded
+2026-12-11 15:51:17 INFO     [+] Checking prerequisites
+2026-12-11 15:51:17 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-11 15:51:17 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-11 15:51:17 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-11 15:51:17 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link]
+2026-12-11 15:51:17 INFO     [+] Processing events (streaming mode)
+2026-12-11 15:51:17 INFO     [+] Flattening: auto → cython
+2026-12-11 15:51:17 INFO     [+] Creating dynamic model
+2026-12-11 15:51:17 INFO     [+] Creating indexes
+2026-12-11 15:51:17 INFO     [+] Total events processed: [magenta]6[/]
+2026-12-11 15:51:17 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link] - [yellow]1[/] rules
+2026-12-11 15:53:08 INFO     [+] Loading ruleset(s)
+2026-12-11 15:53:08 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Disable.yml][cyan]rules/T1685_Defender_Disable.yml[/][/link]
+2026-12-11 15:53:08 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-11 15:53:08 INFO     [+] 1 rules loaded
+2026-12-11 15:53:08 INFO     [+] Checking prerequisites
+2026-12-11 15:53:08 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-11 15:53:08 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-11 15:53:08 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-11 15:53:08 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link]
+2026-12-11 15:53:08 INFO     [+] Processing events (streaming mode)
+2026-12-11 15:53:08 INFO     [+] Flattening: auto → cython
+2026-12-11 15:53:08 INFO     [+] Creating dynamic model
+2026-12-11 15:53:08 INFO     [+] Creating indexes
+2026-12-11 15:53:08 INFO     [+] Total events processed: [magenta]6[/]
+2026-12-11 15:53:08 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link] - [yellow]1[/] rules
+2026-12-11 15:53:18 INFO     [+] Loading ruleset(s)
+2026-12-11 15:53:18 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Disable.yml][cyan]rules/T1685_Defender_Disable.yml[/][/link]
+2026-12-11 15:53:18 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-11 15:53:18 INFO     [+] 1 rules loaded
+2026-12-11 15:53:18 INFO     [+] Checking prerequisites
+2026-12-11 15:53:18 INFO     [+] Auto-detected log type: [cyan]generic_xml[/] ([yellow]xml[/]) - confidence: [red]low[/]
+2026-12-11 15:53:18 WARNING  [yellow]   [!] Low confidence detection. Consider using explicit format flags (-j, -x, -S, -AU, etc.)[/]
+2026-12-11 15:53:18 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-11 15:53:18 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.xml][cyan]defender_sigma_synthetic.xml[/][/link]
+2026-12-11 15:53:18 INFO     [+] Processing events (streaming mode)
+2026-12-11 15:53:18 INFO     [+] Flattening: auto → cython
+2026-12-11 15:53:18 INFO     [+] Creating dynamic model
+2026-12-11 15:53:18 INFO     [+] Creating indexes
+2026-12-11 15:53:18 INFO     [+] Total events processed: [magenta]6[/]
+2026-12-11 15:53:18 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.xml][cyan]defender_sigma_synthetic.xml[/][/link] - [yellow]1[/] rules
+2026-12-11 15:55:53 INFO     [+] Loading ruleset(s)
+2026-12-11 15:55:53 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Disable.yml][cyan]rules/T1685_Defender_Disable.yml[/][/link]
+2026-12-11 15:55:53 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-11 15:55:53 INFO     [+] 1 rules loaded
+2026-12-11 15:55:53 INFO     [+] Checking prerequisites
+2026-12-11 15:55:53 INFO     [+] Auto-detected log type: [cyan]generic_xml[/] ([yellow]xml[/]) - confidence: [red]low[/]
+2026-12-11 15:55:53 WARNING  [yellow]   [!] Low confidence detection. Consider using explicit format flags (-j, -x, -S, -AU, etc.)[/]
+2026-12-11 15:55:53 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-11 15:55:53 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.xml][cyan]defender_sigma_synthetic.xml[/][/link]
+2026-12-11 15:55:53 INFO     [+] Processing events (streaming mode)
+2026-12-11 15:55:53 INFO     [+] Flattening: auto → cython
+2026-12-11 15:55:53 INFO     [+] Creating dynamic model
+2026-12-11 15:55:53 INFO     [+] Creating indexes
+2026-12-11 15:55:53 INFO     [+] Total events processed: [magenta]6[/]
+2026-12-11 15:55:53 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.xml][cyan]defender_sigma_synthetic.xml[/][/link] - [yellow]1[/] rules
+2026-12-11 15:57:37 INFO     [+] Loading ruleset(s)
+2026-12-11 15:57:37 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Disable_event-4104.yml][cyan]rules/T1685_Defender_Disable_event-4104.yml[/][/link]
+2026-12-11 15:57:37 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-11 15:57:37 INFO     [+] 1 rules loaded
+2026-12-11 15:57:37 INFO     [+] Checking prerequisites
+2026-12-11 15:57:37 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-11 15:57:37 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-11 15:57:37 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-11 15:57:37 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link]
+2026-12-11 15:57:37 INFO     [+] Processing events (streaming mode)
+2026-12-11 15:57:37 INFO     [+] Flattening: auto → cython
+2026-12-11 15:57:37 INFO     [+] Creating dynamic model
+2026-12-11 15:57:37 INFO     [+] Creating indexes
+2026-12-11 15:57:37 INFO     [+] Total events processed: [magenta]6[/]
+2026-12-11 15:57:37 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/defender_sigma_synthetic.json][cyan]defender_sigma_synthetic.json[/][/link] - [yellow]1[/] rules
+2026-12-11 15:57:46 INFO     [+] Loading ruleset(s)
+2026-12-11 15:57:46 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Disable_event-4104.yml][cyan]rules/T1685_Defender_Disable_event-4104.yml[/][/link]
+2026-12-11 15:57:46 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-11 15:57:46 INFO     [+] 1 rules loaded
+2026-12-11 15:57:46 INFO     [+] Checking prerequisites
+2026-12-11 15:57:46 INFO     [+] Auto-detected log type: [cyan]windows_evtx[/] ([yellow]evtx[/]) - confidence: [green]high[/]
+2026-12-11 15:57:46 INFO     [+] Auto-detected timestamp field: [cyan]SystemTime[/]
+2026-12-11 15:57:46 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-11 15:57:46 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link]
+2026-12-11 15:57:46 INFO     [+] Processing events (streaming mode)
+2026-12-11 15:57:46 INFO     [+] Flattening: auto → cython
+2026-12-11 15:57:46 INFO     [+] Creating dynamic model
+2026-12-11 15:57:46 INFO     [+] Creating indexes
+2026-12-11 15:57:46 INFO     [+] Total events processed: [magenta]50[/]
+2026-12-11 15:57:46 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/Defender-critical-features-disabled-PowerShell.evtx][cyan]Defender-critical-features-disabled-PowerShell.evtx[/][/link] - [yellow]1[/] rules
+2026-12-13 01:08:37 INFO     [+] Loading ruleset(s)
+2026-12-13 01:08:37 WARNING  [yellow]    [!] Ruleset path does not exist: ../../rules/T1685_Defender_Disable.yml[/]
+2026-12-13 01:08:37 ERROR    [red]    [-] No rules to execute ![/]
+2026-12-13 01:08:37 ERROR    [red]    [-] No rules to execute: check the ruleset(s) given to [cyan]--ruleset[/][/]
+2026-12-13 01:09:06 INFO     [+] Loading ruleset(s)
+2026-12-13 01:09:06 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Disable.yml][cyan]rules/T1685_Defender_Disable.yml[/][/link]
+2026-12-13 01:09:06 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-13 01:09:06 INFO     [+] 1 rules loaded
+2026-12-13 01:09:06 INFO     [+] Checking prerequisites
+2026-12-13 01:09:06 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-13 01:09:06 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-13 01:09:06 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-13 01:09:06 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario1_set_mppreference_disable_realtime.json][cyan]scenario1_set_mppreference_disable_realtime.json[/][/link]
+2026-12-13 01:09:06 INFO     [+] Processing events (streaming mode)
+2026-12-13 01:09:06 INFO     [+] Flattening: auto → cython
+2026-12-13 01:09:06 INFO     [+] Creating dynamic model
+2026-12-13 01:09:06 INFO     [+] Creating indexes
+2026-12-13 01:09:06 INFO     [+] Total events processed: [magenta]1[/]
+2026-12-13 01:09:06 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario1_set_mppreference_disable_realtime.json][cyan]scenario1_set_mppreference_disable_realtime.json[/][/link] - [yellow]1[/] rules
+2026-12-13 01:10:42 INFO     [+] Loading ruleset(s)
+2026-12-13 01:10:42 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Disable.yml][cyan]rules/T1685_Defender_Disable.yml[/][/link]
+2026-12-13 01:10:42 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-13 01:10:42 INFO     [+] 1 rules loaded
+2026-12-13 01:10:42 INFO     [+] Checking prerequisites
+2026-12-13 01:10:42 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-13 01:10:42 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-13 01:10:42 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-13 01:10:42 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario3_mixed_set_add_encoded_mshta.json][cyan]scenario3_mixed_set_add_encoded_mshta.json[/][/link]
+2026-12-13 01:10:42 INFO     [+] Processing events (streaming mode)
+2026-12-13 01:10:42 INFO     [+] Flattening: auto → cython
+2026-12-13 01:10:42 INFO     [+] Creating dynamic model
+2026-12-13 01:10:42 INFO     [+] Creating indexes
+2026-12-13 01:10:42 INFO     [+] Total events processed: [magenta]1[/]
+2026-12-13 01:10:42 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario3_mixed_set_add_encoded_mshta.json][cyan]scenario3_mixed_set_add_encoded_mshta.json[/][/link] - [yellow]1[/] rules
+2026-12-13 01:13:01 INFO     [+] Loading ruleset(s)
+2026-12-13 01:13:01 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Disable.yml][cyan]rules/T1685_Defender_Disable.yml[/][/link]
+2026-12-13 01:13:02 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-13 01:13:02 INFO     [+] 1 rules loaded
+2026-12-13 01:13:02 INFO     [+] Checking prerequisites
+2026-12-13 01:13:02 ERROR    [red]    [-] Unable to find events from submitted path[/]
+2026-12-13 01:13:05 INFO     [+] Loading ruleset(s)
+2026-12-13 01:13:05 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Disable.yml][cyan]rules/T1685_Defender_Disable.yml[/][/link]
+2026-12-13 01:13:05 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-13 01:13:05 INFO     [+] 1 rules loaded
+2026-12-13 01:13:05 INFO     [+] Checking prerequisites
+2026-12-13 01:13:05 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-13 01:13:05 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-13 01:13:05 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-13 01:13:05 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario4_mixed_set_add_registry_wmi.json][cyan]scenario4_mixed_set_add_registry_wmi.json[/][/link]
+2026-12-13 01:13:05 INFO     [+] Processing events (streaming mode)
+2026-12-13 01:13:05 INFO     [+] Flattening: auto → cython
+2026-12-13 01:13:05 INFO     [+] Creating dynamic model
+2026-12-13 01:13:05 INFO     [+] Creating indexes
+2026-12-13 01:13:05 INFO     [+] Total events processed: [magenta]3[/]
+2026-12-13 01:13:05 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario4_mixed_set_add_registry_wmi.json][cyan]scenario4_mixed_set_add_registry_wmi.json[/][/link] - [yellow]1[/] rules
+2026-12-13 01:13:15 INFO     [+] Loading ruleset(s)
+2026-12-13 01:13:15 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Disable.yml][cyan]rules/T1685_Defender_Disable.yml[/][/link]
+2026-12-13 01:13:15 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-13 01:13:15 INFO     [+] 1 rules loaded
+2026-12-13 01:13:15 INFO     [+] Checking prerequisites
+2026-12-13 01:13:15 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-13 01:13:15 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-13 01:13:15 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-13 01:13:15 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario5_mixed_set_add_amsi_schedtask_logclear.json][cyan]scenario5_mixed_set_add_amsi_schedtask_logclear.json[/][/link]
+2026-12-13 01:13:15 INFO     [+] Processing events (streaming mode)
+2026-12-13 01:13:15 INFO     [+] Flattening: auto → cython
+2026-12-13 01:13:15 INFO     [+] Creating dynamic model
+2026-12-13 01:13:15 INFO     [+] Creating indexes
+2026-12-13 01:13:15 INFO     [+] Total events processed: [magenta]3[/]
+2026-12-13 01:13:15 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario5_mixed_set_add_amsi_schedtask_logclear.json][cyan]scenario5_mixed_set_add_amsi_schedtask_logclear.json[/][/link] - [yellow]1[/] rules
+2026-12-13 01:13:36 INFO     [+] Loading ruleset(s)
+2026-12-13 01:13:36 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Exclusions.yml][cyan]rules/T1685_Defender_Exclusions.yml[/][/link]
+2026-12-13 01:13:36 ERROR    [red]    [-] Cannot convert rules/T1685_Defender_Exclusions.yml Modifier SigmaContainsModifier incompatible to value type of '<sigma.types.SigmaNull object at 0x7f4b28d6a3c0>' in /home/mhndbg/detection-lab/rules/T1685_Defender_Exclusions.yml[/]
+2026-12-13 01:13:36 ERROR    [red]    [-] No rules to execute ![/]
+2026-12-13 01:13:36 ERROR    [red]    [-] No rules to execute: check the ruleset(s) given to [cyan]--ruleset[/][/]
+2026-12-13 01:18:52 INFO     [+] Loading ruleset(s)
+2026-12-13 01:18:52 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Exclusions.yml][cyan]rules/T1685_Defender_Exclusions.yml[/][/link]
+2026-12-13 01:18:52 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-13 01:18:52 INFO     [+] 1 rules loaded
+2026-12-13 01:18:52 INFO     [+] Checking prerequisites
+2026-12-13 01:18:52 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-13 01:18:52 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-13 01:18:52 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-13 01:18:52 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario5_mixed_set_add_amsi_schedtask_logclear.json][cyan]scenario5_mixed_set_add_amsi_schedtask_logclear.json[/][/link]
+2026-12-13 01:18:52 INFO     [+] Processing events (streaming mode)
+2026-12-13 01:18:52 INFO     [+] Flattening: auto → cython
+2026-12-13 01:18:52 INFO     [+] Creating dynamic model
+2026-12-13 01:18:52 INFO     [+] Creating indexes
+2026-12-13 01:18:52 INFO     [+] Total events processed: [magenta]3[/]
+2026-12-13 01:18:52 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario5_mixed_set_add_amsi_schedtask_logclear.json][cyan]scenario5_mixed_set_add_amsi_schedtask_logclear.json[/][/link] - [yellow]1[/] rules
+2026-12-13 01:19:31 INFO     [+] Loading ruleset(s)
+2026-12-13 01:19:31 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Exclusions.yml][cyan]rules/T1685_Defender_Exclusions.yml[/][/link]
+2026-12-13 01:19:31 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-13 01:19:31 INFO     [+] 1 rules loaded
+2026-12-13 01:19:31 INFO     [+] Checking prerequisites
+2026-12-13 01:19:31 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-13 01:19:31 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-13 01:19:31 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-13 01:19:31 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario1_set_mppreference_disable_realtime.json][cyan]scenario1_set_mppreference_disable_realtime.json[/][/link]
+2026-12-13 01:19:31 INFO     [+] Processing events (streaming mode)
+2026-12-13 01:19:31 INFO     [+] Flattening: auto → cython
+2026-12-13 01:19:31 INFO     [+] Creating dynamic model
+2026-12-13 01:19:31 INFO     [+] Creating indexes
+2026-12-13 01:19:31 INFO     [+] Total events processed: [magenta]1[/]
+2026-12-13 01:19:31 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario1_set_mppreference_disable_realtime.json][cyan]scenario1_set_mppreference_disable_realtime.json[/][/link] - [yellow]1[/] rules
+2026-12-13 01:19:36 INFO     [+] Loading ruleset(s)
+2026-12-13 01:19:36 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Exclusions.yml][cyan]rules/T1685_Defender_Exclusions.yml[/][/link]
+2026-12-13 01:19:36 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-13 01:19:36 INFO     [+] 1 rules loaded
+2026-12-13 01:19:36 INFO     [+] Checking prerequisites
+2026-12-13 01:19:36 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-13 01:19:36 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-13 01:19:36 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-13 01:19:36 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario2_add_mppreference_exclusion_path.json][cyan]scenario2_add_mppreference_exclusion_path.json[/][/link]
+2026-12-13 01:19:36 INFO     [+] Processing events (streaming mode)
+2026-12-13 01:19:36 INFO     [+] Flattening: auto → cython
+2026-12-13 01:19:36 INFO     [+] Creating dynamic model
+2026-12-13 01:19:36 INFO     [+] Creating indexes
+2026-12-13 01:19:36 INFO     [+] Total events processed: [magenta]1[/]
+2026-12-13 01:19:36 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario2_add_mppreference_exclusion_path.json][cyan]scenario2_add_mppreference_exclusion_path.json[/][/link] - [yellow]1[/] rules
+2026-12-13 01:19:42 INFO     [+] Loading ruleset(s)
+2026-12-13 01:19:42 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Exclusions.yml][cyan]rules/T1685_Defender_Exclusions.yml[/][/link]
+2026-12-13 01:19:42 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-13 01:19:42 INFO     [+] 1 rules loaded
+2026-12-13 01:19:42 INFO     [+] Checking prerequisites
+2026-12-13 01:19:42 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-13 01:19:42 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-13 01:19:42 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-13 01:19:42 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario3_mixed_set_add_encoded_mshta.json][cyan]scenario3_mixed_set_add_encoded_mshta.json[/][/link]
+2026-12-13 01:19:42 INFO     [+] Processing events (streaming mode)
+2026-12-13 01:19:42 INFO     [+] Flattening: auto → cython
+2026-12-13 01:19:42 INFO     [+] Creating dynamic model
+2026-12-13 01:19:42 INFO     [+] Creating indexes
+2026-12-13 01:19:42 INFO     [+] Total events processed: [magenta]1[/]
+2026-12-13 01:19:42 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario3_mixed_set_add_encoded_mshta.json][cyan]scenario3_mixed_set_add_encoded_mshta.json[/][/link] - [yellow]1[/] rules
+2026-12-13 01:21:49 INFO     [+] Loading ruleset(s)
+2026-12-13 01:21:49 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Exclusions.yml][cyan]rules/T1685_Defender_Exclusions.yml[/][/link]
+2026-12-13 01:21:49 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-13 01:21:49 INFO     [+] 1 rules loaded
+2026-12-13 01:21:49 INFO     [+] Checking prerequisites
+2026-12-13 01:21:49 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-13 01:21:49 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-13 01:21:49 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-13 01:21:49 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario3_mixed_set_add_encoded_mshta.json][cyan]scenario3_mixed_set_add_encoded_mshta.json[/][/link]
+2026-12-13 01:21:49 INFO     [+] Processing events (streaming mode)
+2026-12-13 01:21:49 INFO     [+] Flattening: auto → cython
+2026-12-13 01:21:49 INFO     [+] Creating dynamic model
+2026-12-13 01:21:49 INFO     [+] Creating indexes
+2026-12-13 01:21:49 INFO     [+] Total events processed: [magenta]1[/]
+2026-12-13 01:21:49 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario3_mixed_set_add_encoded_mshta.json][cyan]scenario3_mixed_set_add_encoded_mshta.json[/][/link] - [yellow]1[/] rules
+2026-12-13 01:28:22 INFO     [+] Loading ruleset(s)
+2026-12-13 01:28:22 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Exclusions.yml][cyan]rules/T1685_Defender_Exclusions.yml[/][/link]
+2026-12-13 01:28:22 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-13 01:28:22 INFO     [+] 1 rules loaded
+2026-12-13 01:28:22 INFO     [+] Checking prerequisites
+2026-12-13 01:28:22 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-13 01:28:22 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-13 01:28:22 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-13 01:28:22 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario3_mixed_set_add_encoded_mshta.json][cyan]scenario3_mixed_set_add_encoded_mshta.json[/][/link]
+2026-12-13 01:28:22 INFO     [+] Processing events (streaming mode)
+2026-12-13 01:28:22 INFO     [+] Flattening: auto → cython
+2026-12-13 01:28:22 INFO     [+] Creating dynamic model
+2026-12-13 01:28:22 INFO     [+] Creating indexes
+2026-12-13 01:28:22 INFO     [+] Total events processed: [magenta]1[/]
+2026-12-13 01:28:22 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario3_mixed_set_add_encoded_mshta.json][cyan]scenario3_mixed_set_add_encoded_mshta.json[/][/link] - [yellow]1[/] rules
+2026-12-13 01:28:30 INFO     [+] Loading ruleset(s)
+2026-12-13 01:28:30 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Exclusions.yml][cyan]rules/T1685_Defender_Exclusions.yml[/][/link]
+2026-12-13 01:28:30 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-13 01:28:30 INFO     [+] 1 rules loaded
+2026-12-13 01:28:30 INFO     [+] Checking prerequisites
+2026-12-13 01:28:30 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-13 01:28:30 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-13 01:28:30 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-13 01:28:30 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario4_mixed_set_add_registry_wmi.json][cyan]scenario4_mixed_set_add_registry_wmi.json[/][/link]
+2026-12-13 01:28:30 INFO     [+] Processing events (streaming mode)
+2026-12-13 01:28:30 INFO     [+] Flattening: auto → cython
+2026-12-13 01:28:30 INFO     [+] Creating dynamic model
+2026-12-13 01:28:30 INFO     [+] Creating indexes
+2026-12-13 01:28:30 INFO     [+] Total events processed: [magenta]3[/]
+2026-12-13 01:28:30 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario4_mixed_set_add_registry_wmi.json][cyan]scenario4_mixed_set_add_registry_wmi.json[/][/link] - [yellow]1[/] rules
+2026-12-13 01:28:38 INFO     [+] Loading ruleset(s)
+2026-12-13 01:28:38 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Exclusions.yml][cyan]rules/T1685_Defender_Exclusions.yml[/][/link]
+2026-12-13 01:28:38 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-13 01:28:38 INFO     [+] 1 rules loaded
+2026-12-13 01:28:38 INFO     [+] Checking prerequisites
+2026-12-13 01:28:38 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-13 01:28:38 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-13 01:28:38 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-13 01:28:38 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario5_mixed_set_add_amsi_schedtask_logclear.json][cyan]scenario5_mixed_set_add_amsi_schedtask_logclear.json[/][/link]
+2026-12-13 01:28:38 INFO     [+] Processing events (streaming mode)
+2026-12-13 01:28:38 INFO     [+] Flattening: auto → cython
+2026-12-13 01:28:38 INFO     [+] Creating dynamic model
+2026-12-13 01:28:38 INFO     [+] Creating indexes
+2026-12-13 01:28:38 INFO     [+] Total events processed: [magenta]3[/]
+2026-12-13 01:28:38 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario5_mixed_set_add_amsi_schedtask_logclear.json][cyan]scenario5_mixed_set_add_amsi_schedtask_logclear.json[/][/link] - [yellow]1[/] rules

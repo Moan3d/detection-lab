@@ -11,7 +11,7 @@ references:
 tags:
   - attack.command-and-control
   - attack.t1105
-  
+
 logsource:
   category: process_creation
   product: windows
@@ -25,5 +25,5 @@ detection:
       - '/addfile'
   condition: all of selection_*
 falsepositives:
-    - Administraive tasks
+    - Administrative tasks
 level: medium

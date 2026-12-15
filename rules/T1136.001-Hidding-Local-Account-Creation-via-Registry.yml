@@ -1,7 +1,7 @@
-title: Hidding Local Account Creation via Registry Modification
+title: Hidden Local Account Creation via Registry Modification
 id: 52bf2611-005e-412d-8596-dcafc7cb9ffd
 status: experimental
-description: Detects attepts to hide Local Account Creation, via Creating a Registry key
+description: Detects attempts to hide Local Account Creation, via Creating a Registry key
 author: Mohaned Bakri
 date: 2026/10/5
 references:

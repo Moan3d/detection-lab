@@ -1,7 +1,7 @@
 title: Suspicious Scheduled Task Creation via at.exe
 id: 5ab19544-d3b0-4e9d-8798-27572dabe575
 status: experimental
-description: detect attepts to Persistence using deprecated at command. 
+description: detect attempts to Persistence using deprecated at command.
 author: Mohaned Bakri
 date: 2026-09-27
 references:

@@ -1,0 +1,150 @@
+---
+tests:
+ - rule: T1003.001-lsass-comsvcs-dump.yml
+   sample: 
+    - tests/samples/sysmon_10_1_memdump_comsvcs_minidump.evtx
+   origin: recorded
+   expect: hit
+   matches: 1
+   tool: Zircolite 4.0.0
+   verified: 2026-11-29
+ - rule: T1003.001-lsass-dump.yml
+   sample: 
+    - tests/samples/sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx
+   origin: recorded
+   expect: hit
+   matches: 1
+   tool: Zircolite 4.0.0
+   verified: 2026-11-29
+ - rule: T1685_Defender_Disable.yml
+   sample: 
+    - tests/samples/defender_sigma_synthetic.json
+   origin: synthetic
+   expect: hit
+   matches: 1
+   tool: Zircolite 4.0.0
+   verified: 2026-12-10
+ - rule: T1685_Defender_Disable_event-4104.yml
+   sample: 
+    - tests/samples/Defender-critical-features-disabled-PowerShell.evtx
+   origin: synthetic
+   expect: hit
+   matches: 1
+   tool: Zircolite 4.0.0
+   verified: 2026-12-10
+ - rule: T1685_Defender_Exclusions.yml
+   sample: 
+    - tests/samples/defender_sigma_synthetic.xml
+   origin: synthetic
+   expect: hit
+   matches: 1
+   tool: Zircolite 4.0.0
+   verified: 2026-12-10
+ - rule: T1685_Defender_Tampering_EventID_5007.yml
+   sample: 
+    - tests/samples/windefend_5007_exclusions.xml
+    - tests/samples/windefend_5007_disables.xml
+   origin: synthetic
+   expect: hit
+   matches: 2
+   tool: Zircolite 4.0.0
+   verified: 2026-12-10
+
+ - rule: T1053.002-suspicious-scheduled-task-with-AT.yml
+   sample:
+   origin:
+   expect: untested
+   matches:
+   tool:
+   verified:
+ - rule: T1053.005-hidden-task-sd-deletion.yml
+   sample:
+   origin:
+   expect: untested
+   matches:
+   tool:
+   verified:
+ - rule: T1053.005-powershell-task-creation.yml
+   sample:
+   origin:
+   expect: untested
+   matches:
+   tool:
+   verified:
+ - rule: T1053.005-schtasks-suspicious-creation.yml
+   sample:
+   origin:
+   expect: untested
+   matches:
+   tool:
+   verified:
+ - rule: T1053.005-Suspicious-Reg.exe-Execution-to-Hide-Scheduled-Task.yml
+   sample:
+   origin:
+   expect: untested
+   matches:
+   tool:
+   verified:
+ - rule: T1053.005-Suspicious-Scheduled-task-XML-File-Creation.yml
+   sample:
+   origin:
+   expect: untested
+   matches:
+   tool:
+   verified:
+ - rule: T1059.001-powershell-abuse.yml
+   sample:
+   origin:
+   expect: untested
+   matches:
+   tool:
+   verified:
+ - rule: T1059.001-WellKnownMaliciousCmdlets.yml
+   sample:
+   origin:
+   expect: untested
+   matches:
+   tool:
+   verified:
+ - rule: T1105-bitsadmin-download.yml
+   sample:
+   origin:
+   expect: untested
+   matches:
+   tool:
+   verified:
+ - rule: T1105-certutil-download.yml
+   sample:
+   origin:
+   expect: untested
+   matches:
+   tool:
+   verified:
+ - rule: T1105-Powershell-ingress-tool.yml
+   sample:
+   origin:
+   expect: untested
+   matches:
+   tool:
+   verified:
+ - rule: T1136.001-hidden-local-user-creation.yml
+   sample:
+   origin:
+   expect: untested
+   matches:
+   tool:
+   verified:
+ - rule: T1136.001-Hidding-Local-Account-Creation-via-Registry.yml
+   sample:
+   origin:
+   expect: untested
+   matches:
+   tool:
+   verified:
+ - rule: T1136.001-Hiding-Local-User-Account-Created-Security-Log.yml
+   sample:
+   origin:
+   expect: untested
+   matches:
+   tool:
+   verified:

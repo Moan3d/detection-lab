@@ -1,0 +1,90 @@
+title: Defender Tampering Via Set-MpPreference
+id: be8acd33-afe2-4a91-9bc8-ca0b0c2ee949
+status: experimental
+description: Detecting Set-MpPreference cmdlet, which is a post-exploitation technique to disable Windows Defender
+author: Mohaned Bakri
+date: 2026-11-28
+references:
+  - https://www.elastic.co/guide/en/security/8.19/disabling-windows-defender-security-settings-via-powershell.html
+  - https://learn.microsoft.com/en-us/powershell/module/defender/add-mppreference?view=windowsserver2025-ps
+  - https://github.com/SigmaHQ/sigma/blob/master/rules/windows/process_creation/proc_creation_win_powershell_defender_disable_feature.yml
+tags:
+  - attack.defense-impairment
+  - attack.t1685
+
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_cmd_img:
+        - Image|endswith:
+            - '\powershell.exe'
+            - '\pwsh.exe'
+        - OriginalFileName:
+            - 'PowerShell.EXE'
+            - 'pwsh.dll'
+    selection_cmd_plantext_cmdlit:
+        CommandLine|contains:
+          - 'Set-MpPreference'
+    selection_cmd_plantext_opt:
+        CommandLine|contains:
+          - 'DisableBehaviorMonitoring'
+          - 'DisableRealtimeMonitoring '
+          - 'DisableScriptScanning'
+          - 'DisableArchiveScanning'
+          - 'DisableEmailScanning'
+          - 'DisableRemovableDriveScanning'
+          - 'DisableScanningNetworkFiles'
+          - 'DisableIOAVProtection'
+          - 'DisableRea'
+          - 'DisableBeh'
+          - 'DisableScr'
+          - 'DisableIOA'
+    selection_cmd_plantext_value:
+        CommandLine|contains:
+          - '$true'
+          - ' 1'
+          - "'1'"
+          - ':1'
+    selection_cmd_encoded_cmdlit:
+        CommandLine|wide|base64offset|contains:
+          - 'Set-MpPreference'
+          - 'set-mppreferece'
+          - 'SET-MPPREFERECE'
+    selection_cmd_encoded_value:
+        CommandLine|wide|base64offset|contains:
+          - '$true'
+          - '$TRUE'
+          - '$True'
+          - '1'
+          - ':1'
+    selection_cmd_encoded_opt:
+        CommandLine|wide|base64offset|contains:
+            - 'disablerealtimemonitoring'
+            - 'DisableRealtimeMonitoring'
+            - 'disablebehaviormonitoring'
+            - 'DisableBehaviorMonitoring'
+            - 'DisableScriptScanning'
+            - 'disablescriptscanning'
+            - 'DisableArchiveScanning'
+            - 'disablearchivescanning'
+            - 'DisableEmailScanning'
+            - 'disableemailscanning'
+            - 'DisableRemovableDriveScanning'
+            - 'disableremovabledrivescanning'
+            - 'DisableScanningNetworkFiles'
+            - 'disablescanningnetworkfiles'
+            - 'DisableIOAVProtection'
+            - 'disableioavprotection'
+            - 'disablerea'
+            - 'disablebeh'
+            - 'disablescr'
+            - 'disableioa'
+            - 'DisableRea'
+            - 'DisableBeh'
+            - 'DisableScr'
+            - 'DisableIOA'
+    condition: selection_cmd_img and ((selection_cmd_plantext_cmdlit and selection_cmd_plantext_opt and selection_cmd_plantext_value ) or (selection_cmd_encoded_cmdlit and selection_cmd_encoded_opt and selection_cmd_encoded_value))
+falsepositives:
+    - administrators disabling defender for special tasks
+level: high

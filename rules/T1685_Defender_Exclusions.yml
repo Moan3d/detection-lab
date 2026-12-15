@@ -1,0 +1,61 @@
+title: Defender tampering through Add-MpPreference exclusions
+id: 8dbf55d4-5155-4c79-8766-d2efd347be8b
+status: experimental
+description: Detecting Add-MpPreference cmdlet, which is a post-exploitation technique to exclude directories or executables from Windows Defender
+author: Mohaned Bakri
+date: 2026-11-28
+references:
+  - https://www.elastic.co/guide/en/security/8.19/disabling-windows-defender-security-settings-via-powershell.html
+  - https://learn.microsoft.com/en-us/powershell/module/defender/add-mppreference?view=windowsserver2025-ps
+
+tags:
+  - attack.defense-impairment
+  - attack.t1685
+
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_img:
+        - Image|endswith:
+            - '\powershell.exe'
+            - '\pwsh.dll'
+        - OriginalFileName:
+            - 'PowerShell.EXE'
+            - 'pwsh.dll'
+    selection_cmd:
+        CommandLine|contains:
+          - 'Add-MpPreference'
+          - 'Set-MpPreference'
+    selection_opt:
+        CommandLine|contains:
+          - 'ExclusionPath'
+          - 'ExclusionExtension'
+          - 'ExclusionProcess'
+          - 'ExclusionIpAddress'
+    selection_encoded_cmd:
+        CommandLine|wide|base64offset|contains:
+          - 'Add-MpPreference'
+          - 'add-mppreference'
+          - 'ADD-MPPREFERENCE'
+          - 'Set-MpPreference'
+          - 'set-mppreference'
+          - 'SET-MPPREFERENCE'
+    selection_encoded_opt:
+        CommandLine|wide|base64offset|contains:
+          - 'ExclusionPath'
+          - 'ExclusionExtension'
+          - 'ExclusionProcess'
+          - 'ExclusionIpAddress'
+          - 'exclusionpath'
+          - 'exclusionextension'
+          - 'exclusionprocess'
+          - 'exclusionipaddress'
+    filter_optional:
+        CommandLine|contains:
+          - 'PLACEHOLDER_DO_NOT_MATCH'
+          # - 'D:\SQLData\'
+    condition: selection_img and ((selection_opt and selection_cmd) or (selection_encoded_cmd and selection_encoded_opt)) and not 1 of filter_*
+falsepositives:
+    - Admins excluding legitimate applications or directories
+level: medium

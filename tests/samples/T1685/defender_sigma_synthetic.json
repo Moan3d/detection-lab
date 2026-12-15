@@ -1,0 +1,245 @@
+[
+  {
+    "Event": {
+      "System": {
+        "Provider": {
+          "#attributes": {
+            "Name": "Microsoft-Windows-Sysmon",
+            "Guid": "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"
+          }
+        },
+        "EventID": 1,
+        "Version": 5,
+        "Level": 4,
+        "Task": 1,
+        "Opcode": 0,
+        "TimeCreated": {
+          "#attributes": {
+            "SystemTime": "2026-12-10T09:00:00.000Z"
+          }
+        },
+        "EventRecordID": 1001,
+        "Channel": "Microsoft-Windows-Sysmon/Operational",
+        "Computer": "WIN10-LAB"
+      },
+      "EventData": {
+        "RuleName": "technique_id=T1562.001,technique_name=Impair Defenses",
+        "UtcTime": "2026-12-10T09:00:00.000Z",
+        "ProcessGuid": "{11111111-1111-1111-1111-111111111111}",
+        "ProcessId": "5201",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "FileVersion": "10.0.19041.1",
+        "Description": "Windows PowerShell",
+        "Product": "Microsoft\u00ae Windows\u00ae Operating System",
+        "Company": "Microsoft Corporation",
+        "CommandLine": "powershell.exe -NoProfile -Command \"Add-MpPreference -ExclusionPath 'C:\\Lab\\Payloads'\"",
+        "CurrentDirectory": "C:\\Users\\analyst\\",
+        "User": "LAB\\analyst",
+        "LogonGuid": "{22222222-2222-2222-2222-222222222222}",
+        "LogonId": "0x12345",
+        "TerminalSessionId": "1",
+        "IntegrityLevel": "High",
+        "Hashes": "SHA256=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+        "ParentProcessGuid": "{33333333-3333-3333-3333-333333333333}",
+        "ParentProcessId": "3000",
+        "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "ParentCommandLine": "explorer.exe",
+        "ParentUser": "LAB\\analyst"
+      }
+    }
+  },
+  {
+    "Event": {
+      "System": {
+        "Provider": {
+          "#attributes": {
+            "Name": "Microsoft-Windows-Sysmon",
+            "Guid": "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"
+          }
+        },
+        "EventID": 1,
+        "Version": 5,
+        "Level": 4,
+        "Task": 1,
+        "Opcode": 0,
+        "TimeCreated": {
+          "#attributes": {
+            "SystemTime": "2026-12-10T09:01:00.000Z"
+          }
+        },
+        "EventRecordID": 1002,
+        "Channel": "Microsoft-Windows-Sysmon/Operational",
+        "Computer": "WIN10-LAB"
+      },
+      "EventData": {
+        "RuleName": "technique_id=T1562.001,technique_name=Impair Defenses",
+        "UtcTime": "2026-12-10T09:01:00.000Z",
+        "ProcessGuid": "{11111111-1111-1111-1111-111111111111}",
+        "ProcessId": "5202",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "FileVersion": "10.0.19041.1",
+        "Description": "Windows PowerShell",
+        "Product": "Microsoft\u00ae Windows\u00ae Operating System",
+        "Company": "Microsoft Corporation",
+        "CommandLine": "powershell.exe -NoProfile -EncodedCommand UwBlAHQALQBNAHAAUAByAGUAZgBlAHIAZQBuAGMAZQAgAC0ARABpAHMAYQBiAGwAZQBSAGUAYQBsAHQAaQBtAGUATQBvAG4AaQB0AG8AcgBpAG4AZwAgACQAdAByAHUAZQA=",
+        "CurrentDirectory": "C:\\Users\\analyst\\",
+        "User": "LAB\\analyst",
+        "LogonGuid": "{22222222-2222-2222-2222-222222222222}",
+        "LogonId": "0x12345",
+        "TerminalSessionId": "1",
+        "IntegrityLevel": "High",
+        "Hashes": "SHA256=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+        "ParentProcessGuid": "{33333333-3333-3333-3333-333333333333}",
+        "ParentProcessId": "3000",
+        "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "ParentCommandLine": "explorer.exe",
+        "ParentUser": "LAB\\analyst"
+      }
+    }
+  },
+  {
+    "Event": {
+      "System": {
+        "Provider": {
+          "#attributes": {
+            "Name": "Microsoft-Windows-Sysmon",
+            "Guid": "{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"
+          }
+        },
+        "EventID": 1,
+        "Version": 5,
+        "Level": 4,
+        "Task": 1,
+        "Opcode": 0,
+        "TimeCreated": {
+          "#attributes": {
+            "SystemTime": "2026-12-10T09:02:00.000Z"
+          }
+        },
+        "EventRecordID": 1003,
+        "Channel": "Microsoft-Windows-Sysmon/Operational",
+        "Computer": "WIN10-LAB"
+      },
+      "EventData": {
+        "RuleName": "technique_id=T1562.001,technique_name=Impair Defenses",
+        "UtcTime": "2026-12-10T09:02:00.000Z",
+        "ProcessGuid": "{11111111-1111-1111-1111-111111111111}",
+        "ProcessId": "5203",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "FileVersion": "10.0.19041.1",
+        "Description": "Windows PowerShell",
+        "Product": "Microsoft\u00ae Windows\u00ae Operating System",
+        "Company": "Microsoft Corporation",
+        "CommandLine": "powershell.exe -NoProfile -Command \"Get-MpPreference | Select-Object -ExpandProperty ExclusionPath\"",
+        "CurrentDirectory": "C:\\Users\\analyst\\",
+        "User": "LAB\\analyst",
+        "LogonGuid": "{22222222-2222-2222-2222-222222222222}",
+        "LogonId": "0x12345",
+        "TerminalSessionId": "1",
+        "IntegrityLevel": "High",
+        "Hashes": "SHA256=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+        "ParentProcessGuid": "{33333333-3333-3333-3333-333333333333}",
+        "ParentProcessId": "3000",
+        "ParentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "ParentCommandLine": "explorer.exe",
+        "ParentUser": "LAB\\analyst"
+      }
+    }
+  },
+  {
+    "Event": {
+      "System": {
+        "Provider": {
+          "#attributes": {
+            "Name": "Microsoft-Windows-PowerShell",
+            "Guid": "{A0C1853B-5C40-4B15-8766-3CF1C58F985A}"
+          }
+        },
+        "EventID": 4104,
+        "Version": 1,
+        "Level": 3,
+        "Task": 2,
+        "Opcode": 15,
+        "TimeCreated": {
+          "#attributes": {
+            "SystemTime": "2026-12-10T09:00:00.100Z"
+          }
+        },
+        "EventRecordID": 2001,
+        "Channel": "Microsoft-Windows-PowerShell/Operational",
+        "Computer": "WIN10-LAB"
+      },
+      "EventData": {
+        "MessageNumber": "1",
+        "MessageTotal": "1",
+        "ScriptBlockText": "Add-MpPreference -ExclusionPath 'C:\\Lab\\Payloads'",
+        "ScriptBlockId": "{44444444-4444-4444-4444-444444444444}",
+        "Path": ""
+      }
+    }
+  },
+  {
+    "Event": {
+      "System": {
+        "Provider": {
+          "#attributes": {
+            "Name": "Microsoft-Windows-PowerShell",
+            "Guid": "{A0C1853B-5C40-4B15-8766-3CF1C58F985A}"
+          }
+        },
+        "EventID": 4104,
+        "Version": 1,
+        "Level": 3,
+        "Task": 2,
+        "Opcode": 15,
+        "TimeCreated": {
+          "#attributes": {
+            "SystemTime": "2026-12-10T09:01:00.100Z"
+          }
+        },
+        "EventRecordID": 2002,
+        "Channel": "Microsoft-Windows-PowerShell/Operational",
+        "Computer": "WIN10-LAB"
+      },
+      "EventData": {
+        "MessageNumber": "1",
+        "MessageTotal": "1",
+        "ScriptBlockText": "Set-Set-MpPreference -DisableRealtimeMonitoring $true -MAPSReporting 0",
+        "ScriptBlockId": "{55555555-5555-5555-5555-555555555555}",
+        "Path": ""
+      }
+    }
+  },
+  {
+    "Event": {
+      "System": {
+        "Provider": {
+          "#attributes": {
+            "Name": "Microsoft-Windows-PowerShell",
+            "Guid": "{A0C1853B-5C40-4B15-8766-3CF1C58F985A}"
+          }
+        },
+        "EventID": 4104,
+        "Version": 1,
+        "Level": 3,
+        "Task": 2,
+        "Opcode": 15,
+        "TimeCreated": {
+          "#attributes": {
+            "SystemTime": "2026-12-10T09:02:00.100Z"
+          }
+        },
+        "EventRecordID": 2003,
+        "Channel": "Microsoft-Windows-PowerShell/Operational",
+        "Computer": "WIN10-LAB"
+      },
+      "EventData": {
+        "MessageNumber": "1",
+        "MessageTotal": "1",
+        "ScriptBlockText": "Get-MpPreference | Select-Object -ExpandProperty ExclusionPath",
+        "ScriptBlockId": "{66666666-6666-6666-6666-666666666666}",
+        "Path": ""
+      }
+    }
+  }
+]

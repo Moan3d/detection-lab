@@ -1,0 +1,40 @@
+title: Detecting Defender Tampring via EventID 5007
+id: 99898cc7-d5b7-453f-a628-9ebdf306159e
+status: experimental
+description: Detecting Set-MpPreference or Add-MpPreference via event id 5007, which is a post-exploitation technique to exclude directories/executables from Windows Defender or disable defender functionalities
+author: Mohaned Bakri
+date: 2026-12-10
+references:
+  - https://research.splunk.com/sources/27f18792-8d95-4871-8853-874b7faf023f/
+  - https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-microsoft-defender-antivirus#event-id-5007
+tags:
+  - attack.defense-impairment
+  - attack.t1685
+
+logsource:
+    product: windows
+    service: windefend
+detection:
+    selection_eid:
+        EventID: 5007
+    selection_newVal:
+        NewValue|contains:
+            - '\DisableRealtimeMonitoring = 0x1'
+            - '\DisableScriptScanning = 0x1'
+            - '\DisableBehaviorMonitoring = 0x1'
+            - '\DisableArchiveScanning = 0x1'
+            - '\DisableEmailScanning = 0x1'
+            - '\DisableRemovableDriveScanning = 0x1'
+            - '\DisableScanningNetworkFiles = 0x1'
+            - '\DisableIOAVProtection = 0x1'
+            - '\DisableIntrusionPreventionSystem = 0x1'
+            - '\Exclusions\Paths\'
+            - '\Exclusions\Processes\'
+            - '\Exclusions\Extensions\'
+            - '\Exclusions\IpAddresses\'
+    condition: selection_eid and selection_newVal
+falsepositives:
+    - legitimate AV products.
+    - Administrators disabling defender or excluding directories/executables.
+    - GPO or Intune policy refreshes can trigger 5007 for exclusions.
+level: medium

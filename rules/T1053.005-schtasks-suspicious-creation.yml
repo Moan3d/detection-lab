@@ -47,6 +47,6 @@ detection:
       - 'mshta.exe'
   condition: selection_1 and selection_create and 1 of selection_sus_*
 falsepositives:
-  - tasks running from Users annd temp folders
-  - administrators running taks via powershell
+  - tasks running from Users and temp folders
+  - administrators running takes via powershell
 level: medium

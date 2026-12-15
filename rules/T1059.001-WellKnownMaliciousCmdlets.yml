@@ -1,5 +1,5 @@
 title: Known Malicious Cmdlets
-id: a38c0683-3ad0-47dc-b6f3-d3d3dc3e51ce 
+id: a38c0683-3ad0-47dc-b6f3-d3d3dc3e51ce
 status: experimental
 description: Detects known malicious PowerShell cmdlets used by attackers, including PowerSploit, PowerView, and Mimikatz invocations.
 author: Mohaned Bakri

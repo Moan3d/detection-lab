@@ -1,7 +1,7 @@
-title: Hidding Local Account Creation
+title: Hidden Local Account Creation
 id: 63051679-3542-40e4-b12d-bf9a118c4031
 status: experimental
-description: Detects attepts to hide Local Account Creation, by appending $ to the end of username
+description: Detects attempts to hide Local Account Creation, by appending $ to the end of username
 author: Mohaned Bakri
 date: 2026/10/5
 references:
@@ -21,7 +21,7 @@ detection:
             - 'cmd.exe'
             - 'wscript.exe'
             - 'mshta.exe'
-        Image|endswith: 
+        Image|endswith:
             - 'net.exe'
             - 'net1.exe'
         CommandLine|contains:

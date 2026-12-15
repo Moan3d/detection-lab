@@ -1,7 +1,7 @@
 title: Detects attempts to hide scheduled tasks
 id: 5d57d60d-1c7f-432a-92db-862ef63cdd4a
 status: experimental
-description: detect attepts to hide scheduled-task by manipulating registry 
+description: detect attempts to hide scheduled-task by manipulating registry
 author: Mohaned Bakri
 date: 2026-09-27
 references:
@@ -23,7 +23,7 @@ detection:
         TargetObject|endswith:
             - '\Index'
             - '\SD'
-            
+
     selection_deletion:
         EventID: 12
         TargetObject|contains: '\Schedule\TaskCache\Tree\'
@@ -34,7 +34,7 @@ detection:
     # Optional: Filter out normal Task Scheduler service activity if it causes false positives
     filter_system:
         Image|endswith: '\svchost.exe'
-        
+
     condition: (selection_modification or selection_deletion) and not filter_system
 falsepositives:
     - Legitimate third-party software managing scheduled tasks via registry (rare)

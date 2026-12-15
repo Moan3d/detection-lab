@@ -1,0 +1,30 @@
+2026-12-11 16:33:56 INFO     [+] Loading ruleset(s)
+2026-12-11 16:33:56 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Disable.yml][cyan]../../rules/T1685_Defender_Disable.yml[/][/link]
+2026-12-11 16:33:56 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-11 16:33:56 INFO     [+] 1 rules loaded
+2026-12-11 16:33:56 INFO     [+] Checking prerequisites
+2026-12-11 16:33:56 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-11 16:33:56 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-11 16:33:56 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-11 16:33:56 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario1_set_mppreference_disable_realtime.json][cyan]scenario1_set_mppreference_disable_realtime.json[/][/link]
+2026-12-11 16:33:56 INFO     [+] Processing events (streaming mode)
+2026-12-11 16:33:56 INFO     [+] Flattening: auto → cython
+2026-12-11 16:33:56 INFO     [+] Creating dynamic model
+2026-12-11 16:33:56 INFO     [+] Creating indexes
+2026-12-11 16:33:56 INFO     [+] Total events processed: [magenta]1[/]
+2026-12-11 16:33:56 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario1_set_mppreference_disable_realtime.json][cyan]scenario1_set_mppreference_disable_realtime.json[/][/link] - [yellow]1[/] rules
+2026-12-11 16:34:15 INFO     [+] Loading ruleset(s)
+2026-12-11 16:34:15 INFO         [>] Converting Native Sigma to Zircolite ruleset : [link=file:///home/mhndbg/detection-lab/rules/T1685_Defender_Disable.yml][cyan]../../rules/T1685_Defender_Disable.yml[/][/link]
+2026-12-11 16:34:15 INFO     [green]\[✓][/] Converted [cyan]1[/] rules
+2026-12-11 16:34:15 INFO     [+] 1 rules loaded
+2026-12-11 16:34:15 INFO     [+] Checking prerequisites
+2026-12-11 16:34:15 INFO     [+] Auto-detected log type: [cyan]sysmon_windows[/] ([yellow]json_array[/]) - confidence: [green]high[/]
+2026-12-11 16:34:15 INFO     [+] Auto-detected timestamp field: [cyan]UtcTime[/]
+2026-12-11 16:34:15 INFO     [+] Processing [yellow]1[/] file(s) separately in streaming mode
+2026-12-11 16:34:15 INFO     [+] Processing file: [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario1_set_mppreference_disable_realtime.json][cyan]scenario1_set_mppreference_disable_realtime.json[/][/link]
+2026-12-11 16:34:15 INFO     [+] Processing events (streaming mode)
+2026-12-11 16:34:15 INFO     [+] Flattening: auto → cython
+2026-12-11 16:34:15 INFO     [+] Creating dynamic model
+2026-12-11 16:34:15 INFO     [+] Creating indexes
+2026-12-11 16:34:15 INFO     [+] Total events processed: [magenta]1[/]
+2026-12-11 16:34:15 INFO     [+] Executing ruleset for [link=file:///home/mhndbg/detection-lab/tests/samples/T1685/scenario1_set_mppreference_disable_realtime.json][cyan]scenario1_set_mppreference_disable_realtime.json[/][/link] - [yellow]1[/] rules

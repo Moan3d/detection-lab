@@ -12,14 +12,14 @@ references:
     - 'https://attack.mitre.org/techniques/T1053/005/'
 logsource:
     product: windows
-    category: file_event  
+    category: file_event
 detection:
     selection:
         TargetFilename|contains: '\Windows\System32\Tasks\'
     filter_legitimate:
         Image|endswith:
-            - '\svchost.exe'          
-            - '\msiexec.exe'          
+            - '\svchost.exe'
+            - '\msiexec.exe'
             - '\setup.exe'
             - '\GoogleUpdate.exe'
             - '\OneDriveStandaloneUpdater.exe'

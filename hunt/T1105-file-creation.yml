@@ -38,4 +38,4 @@ detection:
       - '\Installutil.exe'
   condition: selection_1
 level: low
-# puting a lot of binaries in the same sigma rule will generate a lot of alerts and falsepositives, each one of them needs a saparet sigma rule, this could be a futur project 
+# putting a lot of binaries in the same sigma rule will generate a lot of alerts and falsepositives, each one of them needs a saparet sigma rule, this could be a futur project 
